@@ -1,79 +1,393 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="정현아 이력서 — 대학 행정·사업운영·예산 및 자산관리·공간기획·글로벌 프로젝트">
-<title>정현아 — 경력기술형 이력서</title>
-<link rel="preconnect" href="https://cdn.jsdelivr.net"><link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
-<style>
-:root{--ink:#172b22;--muted:#637168;--green:#315d46;--line:#dce4dd;--paper:#fffefa;--wash:#f1f5f0}
-*{box-sizing:border-box}body{margin:0;background:#eaf0eb;color:var(--ink);font:15px/1.68 Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif}
-.toolbar{max-width:980px;margin:22px auto 0;display:flex;justify-content:space-between;gap:14px;padding:0 8px;font-size:13px}.toolbar a,.links a{color:var(--green);text-decoration:none;font-weight:700}
-main{max-width:980px;margin:18px auto 44px;padding:58px 68px;background:var(--paper);box-shadow:0 12px 45px #17332812}
-header{border-bottom:2px solid var(--ink);padding-bottom:24px}.eyebrow{font-size:11px;letter-spacing:.16em;font-weight:800;color:var(--green)}h1{font-size:42px;letter-spacing:-.045em;line-height:1.1;margin:8px 0}.headline{font-size:17px;color:var(--green);font-weight:750;margin:8px 0 12px}.intro{max-width:780px;margin-top:14px}.links{display:flex;flex-wrap:wrap;gap:7px 18px;font-size:13px;color:var(--muted)}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}.metric{background:var(--wash);padding:15px;border-top:2px solid var(--green)}.metric b{display:block;font-size:22px;line-height:1.2;letter-spacing:-.03em}.metric span{font-size:12px;color:var(--muted)}
-section{margin-top:30px;break-inside:auto}h2{font-size:16px;letter-spacing:.1em;color:var(--green);border-bottom:1px solid var(--line);padding-bottom:8px;margin:0 0 14px}
-h3{font-size:15px;margin:0 0 4px}.entry{margin:0 0 17px;break-inside:avoid}.entry-head{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.period{font-size:12px;color:var(--muted);white-space:nowrap;font-weight:650}.sub{font-size:13px;color:var(--muted)}ul{margin:7px 0 0;padding-left:19px}li+li{margin-top:3px}.tags{font-size:12px;color:var(--green);font-weight:650}
-.project{padding:0 0 16px;margin-bottom:16px;border-bottom:1px solid var(--line);break-inside:avoid}.project:last-child{border:0}.project h3{font-size:15px}.project-meta{font-size:12px;color:var(--muted);margin-bottom:6px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.compact{margin:0}.compact li{margin-top:3px}.notice{font-size:12px;color:var(--muted);background:var(--wash);padding:12px 15px;margin-top:22px}
-@media(max-width:700px){main{margin:12px;padding:30px 22px}.toolbar{margin:12px 18px;flex-wrap:wrap}h1{font-size:34px}.metrics{grid-template-columns:repeat(2,1fr)}.entry-head{display:block}.period{display:block}.two{grid-template-columns:1fr}}
-@media print{body{background:white;font-size:10.5pt}.toolbar{display:none}main{max-width:none;margin:0;padding:12mm 14mm;box-shadow:none}.metrics{break-inside:avoid}.metric{padding:10px}.metric b{font-size:18px}a{color:inherit}.project,.entry{break-inside:avoid}section{margin-top:22px}}
-</style></head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <title>정현아 — 이력서</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    :root {
+      color-scheme: light only;
+      --bg-page: #f4f4f2;
+      --bg-sheet: #ffffff;
+      --bg-subtle: #fafaf9;
+      --ink-primary: #18181b;
+      --ink-secondary: #27272a;
+      --ink-muted: #52525b;
+      --line: #e4e4e7;
+      --line-strong: #d4d4d8;
+      --accent: #1f4e3d;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page) !important;
+      color: var(--ink-primary) !important;
+      -webkit-font-smoothing: antialiased;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(31, 78, 61, 0.35);
+    }
+    a:hover { text-decoration-color: var(--accent); }
+    .toolbar {
+      max-width: 820px;
+      margin: 24px auto 12px;
+      padding: 0 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+    }
+    .toolbar-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .toolbar-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+    .toolbar-links a:hover {
+      color: var(--ink-primary);
+      text-decoration: underline;
+    }
+    .btn-print {
+      appearance: none;
+      background: #1f4e3d;
+      color: #ffffff;
+      border: 1px solid #1f4e3d;
+      border-radius: 5px;
+      padding: 6px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-print:hover { background: #163a2d; border-color: #163a2d; }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto 48px;
+      background-color: var(--bg-sheet) !important;
+      color: var(--ink-primary) !important;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+      padding: 50px 54px;
+    }
+    .rs-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1.5px solid var(--ink-primary);
+    }
+    .rs-header-main { flex: 1; min-width: 0; }
+    .rs-name-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .rs-name {
+      margin: 0;
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      line-height: 1.2;
+    }
+    .rs-en-name { font-size: 15.5px; font-weight: 500; color: var(--ink-muted); }
+    .rs-role { margin: 6px 0 12px; font-size: 15px; font-weight: 500; color: #3f3f46; }
+    .rs-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .rs-photo {
+      width: 78px;
+      height: 100px;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      flex-shrink: 0;
+      background: var(--bg-page);
+    }
+    .rs-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .rs-intro { margin: 20px 0 0; color: var(--ink-secondary); font-size: 14.3px; line-height: 1.74; }
+    .rs-section { margin-top: 30px; }
+    .rs-sec-title {
+      margin: 0 0 14px;
+      padding-bottom: 7px;
+      border-bottom: 1px solid var(--line);
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink-primary);
+    }
+    .lang-en .rs-sec-title { font-size: 12.8px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .rs-entry { margin-bottom: 20px; break-inside: avoid; page-break-inside: avoid; }
+    .rs-entry:last-child { margin-bottom: 0; }
+    .rs-entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .rs-entry-title { margin: 0; font-size: 15px; font-weight: 700; color: var(--ink-primary); }
+    .rs-entry-org { font-weight: 500; color: #3f3f46; }
+    .rs-entry-date { font-size: 13px; color: var(--ink-muted); white-space: nowrap; }
+    .rs-entry-meta { margin: 3px 0 8px; font-size: 13.2px; color: var(--ink-muted); }
+    .rs-list { margin: 7px 0 0; padding-left: 18px; color: var(--ink-secondary); }
+    .rs-list li { margin-bottom: 5.5px; font-size: 14px; line-height: 1.64; }
+    .rs-list li strong { color: var(--ink-primary); font-weight: 600; }
+    .rs-project {
+      padding: 15px 18px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      margin-bottom: 13px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .rs-project:last-child { margin-bottom: 0; }
+    .rs-project-links { margin-top: 8px; font-size: 13px; color: var(--ink-muted); }
+    .rs-project-links a { margin-right: 12px; font-weight: 500; }
+    .rs-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 32px; }
+    .rs-sub-heading { margin: 0 0 8px; font-size: 13.8px; font-weight: 700; color: var(--ink-primary); }
+    .rs-kv-list { margin: 0; padding: 0; list-style: none; }
+    .rs-kv-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 4.5px 0;
+      font-size: 13.6px;
+      color: var(--ink-secondary);
+      border-bottom: 1px dotted var(--line);
+    }
+    .rs-kv-list li:last-child { border-bottom: none; }
+    .rs-kv-date { color: var(--ink-muted); font-size: 12.8px; white-space: nowrap; flex-shrink: 0; }
+    .rs-simple-list { margin: 0; padding: 0; list-style: none; font-size: 13.6px; color: var(--ink-secondary); }
+    .rs-simple-list li { padding: 4px 0; }
+    .rs-simple-list strong { color: var(--ink-primary); font-weight: 600; }
+    @media (max-width: 680px) {
+      .toolbar { margin: 14px 16px 10px; }
+      .sheet { margin: 0 0 32px; padding: 28px 20px; border-radius: 0; border-left: none; border-right: none; }
+      .rs-grid-2 { grid-template-columns: 1fr; }
+      .rs-header { flex-direction: column-reverse; gap: 14px; }
+    }
+    @media print {
+      @page { size: A4; margin: 13mm 14mm; }
+      html, body { background: #ffffff !important; font-size: 10pt; }
+      .toolbar { display: none; }
+      .sheet { max-width: none; margin: 0; padding: 0; border: none; box-shadow: none; }
+      .rs-project { background: #ffffff !important; border: 1px solid #d4d4d8; border-left: 2.5px solid #1f4e3d; }
+      a { color: #18181b; text-decoration: none; }
+    }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 14.5px;
+      line-height: 1.66;
+    }
+  </style>
+</head>
 <body>
-<nav class="toolbar"><a href="/">← 포트폴리오</a><a href="/en/resume.html" lang="en">English resume →</a><a href="#" onclick="window.print();return false">인쇄 / PDF 저장</a></nav>
-<main>
-<header>
-<div class="eyebrow">RESUME · PROJECT & BUSINESS OPERATIONS</div>
-<h1>정현아 <span style="font-size:20px;font-weight:550;color:#637168">Jeong Hyoun-A</span></h1>
-<p class="headline">공간과 상황을 분석해, 경험과 운영의 품질을 개선하는 사람입니다.</p>
-<div class="links"><span>이메일 <a href="mailto:hana9256@naver.com">hana9256@naver.com</a></span><a href="https://iamjerry37.github.io/">포트폴리오</a><a href="https://iamjerry37.github.io/en/">English Portfolio</a></div>
-<p class="intro">생태조경디자인 전공과 건축공학 부전공을 바탕으로 공간을 분석하고, 대학 행정 현장에서는 예산·구매·자산·시설·교육 프로그램을 기획부터 집행과 정산까지 연결해 왔습니다. 공공기관의 행정 정확성, 다양한 이해관계자와의 조율, 현장 중심의 실행력을 강점으로 합니다.</p>
-</header>
-<div class="metrics">
-<div class="metric"><b>5,182만 원</b><span>4개 재원 사업비 운영·집행 지원</span></div>
-<div class="metric"><b>682.1만 원</b><span>학과 기자재 취득 예산 관리</span></div>
-<div class="metric"><b>9회 · 4회</b><span>전문가 특강 · 현장답사 운영</span></div>
-<div class="metric"><b>100만+ 회</b><span>홍보대사 팀 제작 영상 최고 조회수</span></div>
-</div>
-<section><h2>핵심 역량</h2><div class="two"><ul class="compact">
-<li>사업 예산 편성·집행·증빙 검토·정산</li><li>구매·조달·견적 비교·검수·자산 등록</li><li>학사·대학원 행정 및 교원 인사 지원</li></ul><ul class="compact">
-<li>교육 프로그램·특강·현장답사 PM</li><li>공간 분석·조경 설계·3D 모델링</li><li>대내외 커뮤니케이션·국제교류·행사 운영</li></ul></div></section>
-<section><h2>경력</h2>
-<div class="entry"><div class="entry-head"><h3>전북대학교 환경생명자원대학 생태조경디자인학과 · 조교(계약직)</h3><span class="period">2026.03 – 현재</span></div><p class="sub">대학원·학사행정 | 교원 채용·인사 | 예산·구매·자산 | 교육·현장 프로그램 운영</p>
-<ul>
-<li><b>학사·대학원 행정:</b> 대학원 입학 및 학사 운영, 수업·시험 일정 관리, 학사 안내와 학생 민원 응대, 교원 채용 및 인사 관련 행정 지원</li>
-<li><b>행정문서·시스템:</b> 2026년 3월 이후 KORUS 공문·행정문서 200건 이상 처리, JUMP 등 학내 시스템 전환 및 운영 지원, 학내 부서와 일정·승인·증빙 업무 조율</li>
-<li><b>사업비 운영:</b> 국립대학육성사업 약 2,900만 원, 글로컬사업 약 1,000만 원, 대학회계 682만 1천 원, PBL 사업 3건 약 600만 원 등 4개 재원 총 약 5,182만 원의 집행·증빙·정산 실무 담당</li>
-<li><b>구매·자산 취득:</b> 총 4,774만 5천 원 규모 대학 기자재 교체 사업 중 학과 배정액 682만 1천 원을 담당. 실습용 고사양 PC 2대의 규격 검토, 견적·구매 품의, 검수, 지출 증빙 및 자산 등록 수행</li>
-<li><b>교육·취업 프로그램:</b> 약 200만 원 규모 취업역량 강화 프로그램의 기획·예산 산출·업체 협의·참여자 안내·운영·결과보고·정산 총괄. 프로그램 순참여 48명, 만족도 91.1%; 서울 궁궐 조경 현장답사에는 학생 20명과 인솔 교원 1명 등 21명 참여</li>
-<li><b>학과 프로그램 운영:</b> 전공·진로 전문가 특강 9회 및 현장답사·탐방 4회 운영. 일정·참여자·외부 강사·업체·차량·보험·현장 동선과 사후 증빙 관리</li>
-<li><b>성과 관리:</b> KORUS 구매·지출·자산 등록 절차와 관련 증빙·정산 자료 관리. 담당 기자재 취득 업무에서 감사 지적 0건</li>
-</ul></div>
-<div class="entry"><div class="entry-head"><h3>전북대학교 홍보실 · 제24기 대학 홍보대사(영상팀)</h3><span class="period">2024.03 – 2025.02</span></div><ul>
-<li>대학 공식 SNS 홍보 콘텐츠의 기획·촬영·편집 및 채널 운영에 팀 단위로 참여</li><li>홍보대사 팀이 제작한 숏폼·홍보 영상 중 100만 회 이상 조회 콘텐츠 배출, 활동 기간 공식 채널 팔로워 약 1만 명 증가에 기여</li><li>외국인 VIP 및 교환학생 대상 캠퍼스 투어·의전, 학교 소개와 방문객 응대</li><li>고등학생 대상 학과 투어 및 교내 축제 공식 홍보 부스 운영</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>라온서피리조트 · 바텐더</h3><span class="period">2023.07 – 2023.08</span></div><ul><li>여름 성수기 다양한 연령대 고객 응대, 음료 제조 및 주문 처리</li><li>팀원과 협업해 피크타임 서비스 흐름과 매장 운영 지원</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>팬도로시 · 바리스타</h3><span class="period">2022.03 – 2022.08</span></div><ul><li>다양한 국적의 대학 구성원 고객 응대, 음료 제조 및 재고 관리</li><li>고객 대기시간 단축을 위한 업무 동선·주문 처리 방식 개선</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>OS · 바리스타(아르바이트)</h3><span class="period">2021.11 – 2022.02</span></div><ul><li>음료 제조·레시피 관리, 주문 접수·고객 응대</li><li>매장 위생·재고 관리 및 원재료 발주 보조</li></ul></div>
-</section>
-<section><h2>주요 프로젝트</h2>
-<div class="project"><h3>01. 학과 예산 운영 및 기자재 조달·자산 취득</h3><p class="project-meta">전북대학교 생태조경디자인학과 · 2026.03 – 현재 · 예산·구매·자산 실무</p><ul><li>대학 전체 4,774만 5천 원 규모 기자재 교체 사업 중 학과 배정액 682만 1천 원을 전담해 실습용 고사양 PC 2대 취득 추진</li><li>규격서 및 비교견적 검토, 구매 품의, 검수, 세금계산서·지출 증빙 확인, KORUS 자산 등록까지 조달 전 과정 수행</li><li>학과 예산과 사업 목적에 맞춰 기자재 사양 및 구매 절차를 검토하고 관련 증빙을 체계적으로 관리</li></ul></div>
-<div class="project"><h3>02. 취업역량 강화 프로그램 및 서울 궁궐 조경 현장답사</h3><p class="project-meta">전북대학교 · 2026 · 약 200만 원 · 21명 참여</p><ul><li>학생 20명과 인솔 교원 1명이 참여한 서울 궁궐 조경 현장답사 기획·운영 총괄</li><li>프로그램 구성, 예산 산출, 차량·식비 등 업체 협의, 참여자 안내, 이동·안전 계획, 현장 운영, 결과보고 및 정산 수행</li><li>만족도 91.1%, 안전사고 0건으로 프로그램 운영</li></ul></div>
-<div class="project"><h3>03. 국제화역량활동단 ‘전빛’ 해외 홍보 및 『전빛이야기』 제작</h3><p class="project-meta">태국·베트남 · 2024.07 · 3주 · 활동단 44명 · 봉사 176시간</p><ul><li>태국 방콕과 베트남 퀴논 지역에서 대학 홍보·문화교류 프로그램 운영. 현지 대학·학교 방문, 유학 설명회 및 영어 프레젠테이션, 행사 MC·통역, 문화체험 부스 운영 참여</li><li>현지 4개 중·고등학교에서 한복·K-pop·한식 등 한국문화 체험 프로그램 운영, 태국·베트남 현지 학생과 교류</li><li><b>개인 담당 총괄:</b> 활동 기록집 『전빛이야기』 제작 총괄. 봉사자 개별 인터뷰 진행, 인터뷰 원고 구성·편집, 활동 기록 정리 및 책자 제작·배포</li><li><b>영상 성과 구분:</b> 태국편·베트남편 영상은 홍보대사 팀에서 제작을 총괄했으며, 개인 단독 영상 총괄 실적으로 기재하지 않음</li><li>태국 랑싯대학교 공연 관련 아세안익스프레스 연속 보도 등 국내외 언론 보도</li></ul><p class="tags"><a href="https://www.aseanexpress.co.kr/news/article.html?no=10147">관련 보도 1</a> · <a href="https://www.aseanexpress.co.kr/news/article.html?no=10149">관련 보도 2</a> · <a href="https://www.aseanexpress.co.kr/news/article.html?no=10148">관련 보도 3</a></p></div>
-<div class="project"><h3>04. 공간·조경 설계 포트폴리오 — CAMP+US / INSIDE OUT</h3><p class="project-meta">서울대학교 조경학과 교류수학 및 전북대학교 졸업설계 · 2022 – 2024</p><ul><li><b>CAMP+US:</b> 서울 서대문구 창천문화공원 대상지 분석을 바탕으로 청년층 야외 업무공간과 풋살 수요를 반영한 오픈 캠퍼스형 도시공원 제안. 2인 팀 프로젝트</li><li>600mm 높이의 3개 단을 활용한 공적·사적 영역 구분, 지상·지하 프로그램 연계, 아트리움·유리 바닥을 통한 자연채광 및 동선 계획</li><li>대상지 분석, 콘셉트·식재 계획, 평면·단면, 투시도, Rhino 3D 모델링, 발표자료 및 최종 전시 판넬 제작</li><li><b>INSIDE OUT:</b> 5·18 민주화운동 최초 희생자 이세종 열사를 기리는 추모 경관 졸업설계. 지하 사색 공간과 열린 캠퍼스 동선의 연계를 통해 추모와 일상 경험을 공간적으로 구성</li><li>CAMP+US 프로젝트로 서울대 조경학과 교류수학 LAAS 동문상 우수상 수상(2022)</li></ul></div>
-</section>
-<section><h2>학력</h2>
-<div class="entry"><div class="entry-head"><h3>전북대학교</h3><span class="period">2021.03 – 2025.02 · 졸업</span></div><ul><li>생태조경디자인학과 학사 · 전공 평점 <b>4.28 / 4.5</b></li><li>건축공학과 부전공 · 평점 <b>3.92 / 4.5</b></li><li>우수졸업생 전북대학교 총장상 수상(2025.02)</li><li>서울대학교 조경학과 교류수학(2022년 2학기)</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>전주한일고등학교</h3><span class="period">2021.02 · 졸업</span></div><p class="sub">이과</p></div>
-</section>
-<section><h2>대외·교내 활동</h2>
-<div class="entry"><div class="entry-head"><h3>전공알림단 · 전공 체험 및 진로교육</h3><span class="period">2023.03 – 2024.06</span></div><ul><li>10개 고등학교에서 생태조경디자인 전공 소개 및 체험형 교육 운영</li><li>전공 교육과정·진로 분야 안내, 고교생 진로 탐색과 대학-고교 연계 지원</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>전북현대모터스 프로축구단 · K리그 퀸컵</h3><span class="period">2023.10</span></div><ul><li>K리그 퀸컵 대회 수비수로 출전, 경기 중 수비 조직 유지 및 팀 전술 수행</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>JBNU Exchange Buddy · 한국인 버디</h3><span class="period">2021.09 – 2022.08</span></div><ul><li>말레이시아·베트남 교환학생 3명의 한국 생활·학업 적응 지원, 주 1회 교류와 캠퍼스 안내</li><li>외국인 유학생 약 40명과 전주 한옥마을 문화체험 및 교류 프로그램 운영 지원</li></ul></div>
-<div class="entry"><div class="entry-head"><h3>UNEPANGEL 전북지부 · 지부장</h3><span class="period">2021.03 – 2022.02</span></div><ul><li>환경보호 캠페인 및 실천 활동 기획·운영, 구성원 활동 조율</li><li>외부 기관·단체와 협력해 지역사회 환경 인식 제고 활동 추진</li></ul></div>
-</section>
-<section><h2>수상 · 자격 · 교육</h2><div class="two">
-<div><h3>수상</h3><ul><li>전북대학교 우수졸업생 총장상 · 2025.02</li><li>전북대학교 에세이 공모전 우수상 · 2024.06</li><li>서울대 조경학과 LAAS 동문상 우수상 · 2022</li><li>좋은수업 에세이 교양우수상 · 2021학년도 2학기</li></ul></div>
-<div><h3>자격 및 교육</h3><ul><li>서비스매니저 2급 · KCDI · 2024.09</li><li>IATA Cabin Crew Training Program · 2024.11–12</li><li>응급처치 일반과정(CPR·AED 포함 8시간) · 대한적십자사 · 2024.11</li><li>필리핀 University of San Jose-Recoletos 어학연수 · 2023.01–02</li></ul></div></div></section>
-<section><h2>언어 · 디지털 도구</h2><div class="two"><div><h3>언어</h3><ul><li>한국어: 모국어</li><li>영어: OPIc IM3 (2025.02.12), 업무상 기본 회화·독해·작문 및 영어 프레젠테이션</li><li>스페인어: 기초 회화·독해·작문</li></ul></div><div><h3>디지털 도구</h3><ul><li>Adobe Photoshop: 상급</li><li>Microsoft PowerPoint: 상급</li><li>문서작성·워드프로세서: 상급</li><li>Excel·스프레드시트: 중급</li><li>Rhino 3D: 중급</li><li>KORUS·JUMP 등 대학 행정시스템</li></ul></div></div></section>
-<p class="notice">※ 본 이력서는 제공된 경력 및 포트폴리오 정보를 바탕으로 구성했습니다. 사업비와 프로젝트 성과는 실제 본인 담당 범위에 맞춰 구분했으며, 생년월일·상세 주소 등 채용 판단에 불필요한 개인정보는 공개 이력서에서 제외했습니다. 제출 전 자격증 번호·수상 명칭·기간 및 수치의 증빙을 최종 확인해 주세요.</p>
-</main></body></html>
+  <nav class="toolbar" aria-label="문서 메뉴">
+    <div class="toolbar-links">
+      <a href="https://iamjerry37.github.io/">← 국문 포트폴리오</a>
+      <a href="https://iamjerry37.github.io/?lang=en">English Portfolio</a>
+      <a href="en/resume.html">English Resume</a>
+    </div>
+    <button type="button" class="btn-print" onclick="window.print()">PDF 저장 / 인쇄</button>
+  </nav>
+  <main class="sheet">
+        <header class="rs-header">
+          <div class="rs-header-main">
+            <div class="rs-name-row">
+              <h1 class="rs-name">정현아</h1>
+              <span class="rs-en-name">Jeong Hyoun-A</span>
+            </div>
+            <p class="rs-role">프로젝트 관리 · 사업운영 · 공간 기획</p>
+            <div class="rs-contact">
+              <span>이메일: <a href="mailto:hana9256@naver.com">hana9256@naver.com</a></span>
+              <span>포트폴리오: <a href="https://iamjerry37.github.io/" target="_blank" rel="noopener">iamjerry37.github.io</a></span>
+            </div>
+          </div>
+          <div class="rs-photo">
+            <img src="assets/bda3fd858cbe.jpg" alt="정현아 증명사진" onerror="this.parentElement.style.display='none'">
+          </div>
+        </header>
+
+        <p class="rs-intro">
+          생태조경디자인을 전공하고 건축공학을 부전공했습니다. 현재 전북대학교 학과 행정 현장에서 5개 재원 총 약 1억 382만 원 규모의 사업비 집행과 정산(5,000만 원 강의실 환경개선 사업 포함), 기자재 조달 및 고정자산 등록, 특강·현장답사·세미나 운영을 맡고 있습니다. 공간과 도면을 이해하는 바탕 위에 예산·일정·현장 동선의 변수를 미리 점검하고 정산까지 정확하게 마무리합니다.
+        </p>
+
+        <section class="rs-section">
+          <h2 class="rs-sec-title">경력</h2>
+
+          <article class="rs-entry">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">전북대학교 생태조경디자인학과 <span class="rs-entry-org">| 조교(계약직)</span></h3>
+              <span class="rs-entry-date">2026.03 – 현재</span>
+            </div>
+            <div class="rs-entry-meta">사업비 운영·정산 · 시설공사 및 기자재 조달 · 현장 프로그램 운영 · 학사 및 교원 인사 지원</div>
+            <ul class="rs-list">
+              <li><strong>5개 재원 약 1억 382만 원 사업비 집행 및 정산:</strong> 강의실 환경개선 지원사업(5,000만 원 당선 확보 및 시설공사 견적 검토·기자재 구매 실무), 국립대학육성사업(2,900만 원), 글로컬사업(1,200만 원), 대학회계(682.1만 원), PBL 사업 3건(600만 원)의 집행 기준 분류, 증빙 검토 및 정산 담당</li>
+              <li><strong>기자재 조달 및 고정자산 등록:</strong> 대학 전체 4,774.5만 원 규모 인프라 교체 사업 중 학과 배정액 682.1만 원을 전담해 실습용 고사양 PC 2대의 규격서·비교견적 검토, 구매 품의, 실물 검수, 세금계산서 정산 및 KORUS 고정자산 등록 완료 (감사 지적 0건)</li>
+              <li><strong>현장 프로그램 및 대규모 세미나 운영:</strong> 전문가 특강 9회, 현장답사 4회(새만금 수목원·정부세종청사·서울 궁궐 21명 등), 부안 조경세미나(100여 명, 예산 1,000만 원)의 예산 산출, 업체 협의, 이동 동선·안전 관리, 결과보고 및 정산 담당 (취업역량 강화 프로그램 순참여 48명, 만족도 91.1%, 전 일정 안전사고 0건)</li>
+              <li><strong>행정 시스템 및 공문 처리:</strong> KORUS·Oasis·JST 기반 공문 및 행정문서 200건 이상 기한 내 처리, 학부·대학원 학사행정(입학·졸업예비사정·학위논문 심사) 및 교원 채용·인사 행정 지원</li>
+            </ul>
+          </article>
+
+          <article class="rs-entry">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">전북대학교 홍보실 <span class="rs-entry-org">| 학생 홍보대사 ‘전율’ 24기 (영상팀·의전)</span></h3>
+              <span class="rs-entry-date">2024.03 – 2025.02</span>
+            </div>
+            <div class="rs-entry-meta">공식 SNS 영상 기획·제작 · 해외 방문단 의전 및 캠퍼스 투어</div>
+            <ul class="rs-list">
+              <li>대학 공식 SNS 숏폼·홍보 영상의 기획, 촬영, 편집 및 채널 운영에 팀 단위로 참여</li>
+              <li>팀 제작 영상 중 조회수 100만 회 이상 콘텐츠 배출, 활동 기간 공식 채널 팔로워 약 1만 명 증가에 기여</li>
+              <li>베트남 퀴논시 대표단 등 해외 방문단·교환학생 캠퍼스 의전, 예비 대학생 대상 학과 투어 및 교내 축제 홍보 부스 운영</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="rs-section">
+          <h2 class="rs-sec-title">주요 프로젝트</h2>
+
+          <article class="rs-project">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">학과 5개 재원(1억 382만 원) 사업 운영 · 시설공사 및 기자재 조달</h3>
+              <span class="rs-entry-date">2026.03 – 현재</span>
+            </div>
+            <div class="rs-entry-meta">전북대학교 생태조경디자인학과 · 5개 재원 총 1억 382만 원 · 감사 지적 0건</div>
+            <ul class="rs-list">
+              <li>5,000만 원 규모 강의실 환경개선 지원사업 당선 후 시설공사 견적 검토 및 시공·실습 기자재 구매·검수 실무 추진</li>
+              <li>대학 인프라 교체 사업(4,774.5만 원) 중 학과 배정분 682.1만 원 전담 — 비교견적, 구매 품의, 검수, 지출 증빙 및 KORUS 고정자산 등록을 오류 없이 마감</li>
+              <li>재원별로 다른 집행 불가 항목과 필수 증빙을 사전 체크리스트로 정리해 정산 반려와 감사 지적 0건 유지</li>
+            </ul>
+          </article>
+
+          <article class="rs-project">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">취업역량 강화 프로그램 · 서울 궁궐 조경 답사 및 부안 세미나 운영</h3>
+              <span class="rs-entry-date">2026</span>
+            </div>
+            <div class="rs-entry-meta">전북대학교 · 순참여 48명(서울 답사 21명) · 부안 세미나 100여 명(1,000만 원) · 만족도 91.1%</div>
+            <ul class="rs-list">
+              <li>약 200만 원 규모 취업역량 프로그램과 서울 궁궐 조경 현장답사(학생 20명·인솔 교원 1명)의 기획, 예산 산출, 차량·식비 업체 협의, 안전 계획, 현장 인솔, 결과보고 및 정산까지 단독 운영</li>
+              <li>새만금 수목원·정부세종청사 답사와 100명 규모 부안 조경세미나를 포함해 전 일정 안전사고 없이 마무리</li>
+            </ul>
+          </article>
+
+          <article class="rs-project">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">국제화역량활동단 ‘전빛’ 해외 홍보 및 활동 기록집 『전빛이야기』 제작</h3>
+              <span class="rs-entry-date">2024.07 (3주)</span>
+            </div>
+            <div class="rs-entry-meta">태국 방콕 · 베트남 퀴논 · 활동단 44명 · 해외봉사 176시간</div>
+            <ul class="rs-list">
+              <li>현지 대학·학교 방문, 유학 설명회 영어 발표, 행사 진행 및 통역, 4개 중·고등학교 한국문화(한복·K-pop·한식) 체험 프로그램 운영 참여</li>
+              <li><strong>개인 단독 담당:</strong> 단원 44명 개별 인터뷰 진행, 원고 구성·편집, 활동 기록 정리 및 책자 『전빛이야기』 인쇄·배포 완료 (현지 홍보 영상은 홍보대사 팀 제작 실적으로 구분)</li>
+            </ul>
+            <div class="rs-project-links">
+              관련 보도:
+              <a href="https://www.aseanexpress.co.kr/news/article.html?no=10147" target="_blank" rel="noopener">아세안익스프레스 기사 1</a>
+              <a href="https://www.aseanexpress.co.kr/news/article.html?no=10149" target="_blank" rel="noopener">기사 2</a>
+              <a href="https://www.aseanexpress.co.kr/news/article.html?no=10148" target="_blank" rel="noopener">기사 3</a>
+            </div>
+          </article>
+
+          <article class="rs-project">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">공간·조경 설계 프로젝트 — CAMP+US / INSIDE OUT</h3>
+              <span class="rs-entry-date">2022 – 2024</span>
+            </div>
+            <div class="rs-entry-meta">서울대학교 조경학과 교류수학 · 전북대학교 졸업설계</div>
+            <ul class="rs-list">
+              <li><strong>CAMP+US (2인 팀 설계):</strong> 서울 서대문구 창천문화공원에 야외 학습·업무 공간과 풋살장 수요를 결합한 오픈 캠퍼스형 공원 제안. 600mm 3단 레벨 구성으로 공적·사적 영역을 구분하고 아트리움·유리 바닥으로 지하 채광 확보. 대상지 분석, 평면·단면도, Rhino 3D 모델링 및 전시 판넬 제작 (서울대 조경학과 LAAS 동문상 우수상, 2022)</li>
+              <li><strong>INSIDE OUT (졸업논문·설계, A+):</strong> 5·18 민주화운동 최초 희생자 이세종 열사 추모 경관 설계. RSVP 사이클을 적용해 지하 사색 공간과 캠퍼스 일상 보행 동선을 연계</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="rs-section">
+          <h2 class="rs-sec-title">학력</h2>
+
+          <article class="rs-entry">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">전북대학교 <span class="rs-entry-org">| 생태조경디자인학과 학사 (건축공학과 부전공)</span></h3>
+              <span class="rs-entry-date">2021.03 – 2025.02</span>
+            </div>
+            <ul class="rs-list">
+              <li>전체 평점 <strong>3.92 / 4.5</strong> (138학점, 93.40점) · 전공 평점 <strong>4.28 / 4.5</strong> (석차 9/29등) · 우수졸업생 총장상 수상 (2025.02)</li>
+            </ul>
+          </article>
+
+          <article class="rs-entry">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">서울대학교 <span class="rs-entry-org">| 조경학과 국내 학사교류</span></h3>
+              <span class="rs-entry-date">2022.09 – 2022.12</span>
+            </div>
+            <ul class="rs-list">
+              <li>교류 평점 <strong>3.90 / 4.5</strong> (15학점) · 「조경설계 1」 A+(‘CAMP+US’, LAAS 동문상 우수상) · 「도예의기초」 A+(‘MOUNT-H’)</li>
+            </ul>
+          </article>
+
+          <article class="rs-entry">
+            <div class="rs-entry-head">
+              <h3 class="rs-entry-title">전주한일고등학교</h3>
+              <span class="rs-entry-date">2021.02 졸업</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="rs-section">
+          <h2 class="rs-sec-title">교내·대외 활동</h2>
+          <ul class="rs-list">
+            <li><strong>전공알림단 (2023.03 – 2024.06):</strong> 10개 고등학교에서 생태조경디자인 전공 소개 및 체험형 진로 교육 진행</li>
+            <li><strong>전북현대모터스 K리그 퀸컵 (2023.10):</strong> 수비수로 출전해 팀 수비 조직 유지 및 경기 전술 수행</li>
+            <li><strong>JBNU Exchange Buddy (2021.09 – 2022.08):</strong> 말레이시아·베트남 교환학생 3명 학교 생활 지원 및 외국인 유학생 약 40명 대상 전주 한옥마을 문화체험 보조</li>
+            <li><strong>UNEP ANGEL 전북지부 지부장 (2021.03 – 2022.02):</strong> 지역 환경보호 캠페인 기획·운영 및 외부 단체 협력 조율</li>
+          </ul>
+        </section>
+
+        <section class="rs-section">
+          <h2 class="rs-sec-title">수상 · 자격 · 활용 도구</h2>
+          <div class="rs-grid-2">
+            <div>
+              <h3 class="rs-sub-heading">수상</h3>
+              <ul class="rs-kv-list">
+                <li><span>전북대학교 우수졸업생 총장상</span><span class="rs-kv-date">2025.02</span></li>
+                <li><span>전북대학교 에세이 공모전 우수상</span><span class="rs-kv-date">2024.06</span></li>
+                <li><span>서울대 조경학과 LAAS 동문상 우수상</span><span class="rs-kv-date">2022.12</span></li>
+                <li><span>좋은수업 에세이 교양우수상</span><span class="rs-kv-date">2021.12</span></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="rs-sub-heading">자격 및 연수</h3>
+              <ul class="rs-kv-list">
+                <li><span>서비스매니저 2급 (KCDI)</span><span class="rs-kv-date">2024.09</span></li>
+                <li><span>필리핀 Univ. of San Jose-Recoletos 어학연수</span><span class="rs-kv-date">2023.01 – 02</span></li>
+              </ul>
+
+              <h3 class="rs-sub-heading" style="margin-top: 16px;">어학 및 도구</h3>
+              <ul class="rs-simple-list">
+                <li><strong>어학:</strong> 한국어(모국어), 영어 OPIc IM3(2025.02 · 업무 회화·발표), 스페인어 기초(A+)</li>
+                <li><strong>도구:</strong> Photoshop, MS Excel, PowerPoint, 한글/MS Word, Rhino 3D</li>
+                <li><strong>행정시스템:</strong> KORUS, Oasis, JST</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+  </main>
+</body>
+</html>
