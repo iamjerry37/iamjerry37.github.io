@@ -7,11 +7,7 @@
 ---
 
 ### Portfolio & Resume
-
-| 구분 | 국문 | 영문 |
-| :--- | :--- | :--- |
-| **포트폴리오** | [국문 포트폴리오](https://iamjerry37.github.io/) | [English Portfolio](https://iamjerry37.github.io/?lang=en) |
-| **이력서** | [국문 이력서](https://iamjerry37.github.io/resume-ko.html) | [English Resume](https://iamjerry37.github.io/en/resume.html) |
+ | [포트폴리오&이력서](https://iamjerry37.github.io/) | 
 
 ---
 
