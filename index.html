@@ -3595,42 +3595,6 @@
         border-left: 2.5px solid #1B314C !important;
       }
     }
-
-  
-    .archive-collapsible {
-      border: 1px solid var(--border-strong);
-      border-radius: 2px;
-      background: var(--bg-soft, #F5F6F8);
-      margin-top: 8px;
-    }
-    .archive-summary-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 14px 18px;
-      cursor: pointer;
-      list-style: none;
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: var(--ink, #1B314C);
-      user-select: none;
-    }
-    .archive-summary-btn::-webkit-details-marker { display: none; }
-    .archive-summary-btn:hover { background: rgba(27, 49, 76, 0.05); }
-    .archive-summary-hint {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--accent-gold, #9A7F52);
-      letter-spacing: 0.02em;
-    }
-    .archive-collapsible[open] .archive-summary-btn {
-      border-bottom: 1px solid var(--border-strong);
-    }
-    .archive-collapsible-body {
-      padding: 16px;
-    }
-
   </style>
 </head>
 <body data-lang="ko" data-view="portfolio">
@@ -3730,7 +3694,24 @@
         </div>
       </div>
 
-      <!-- Capability Matrix removed to eliminate KPI redundancy -->
+      <!-- Core Capability & Experience Matrix -->
+      <div class="jobfit-wrap" aria-label="Capability Matrix">
+        <div class="jobfit-header">
+          <div>
+            <div class="jobfit-kicker" id="jobfitKicker"></div>
+            <h3 class="jobfit-title" id="jobfitTitle"></h3>
+          </div>
+          <div class="jobfit-sub" id="jobfitSub"></div>
+        </div>
+        <div class="jobfit-table-scroll">
+          <table class="jobfit-table">
+            <thead>
+              <tr id="jobfitHeadRow"></tr>
+            </thead>
+            <tbody id="jobfitBody"></tbody>
+          </table>
+        </div>
+      </div>
     </section>
 
     <!-- 02 FEATURED PROJECTS -->
@@ -3758,7 +3739,41 @@
 
       <div class="activities-grid" id="activitiesGrid"></div>
 
-      <!-- Video block consolidated into Project 03 archive links -->
+      <!-- VIDEO WORK -->
+      <div class="video-block">
+        <div class="section-label" id="videoLabel">VIDEO WORK · STUDENT AMBASSADOR TEAM</div>
+        <div class="video-head-row">
+          <h3 class="video-heading" id="videoHeading">태국편 · 베트남편 홍보 영상</h3>
+          <span class="video-role-badge" id="videoBadge">홍보대사 팀 제작</span>
+        </div>
+        <p class="video-sub" id="videoSub"></p>
+        <div class="video-grid">
+          <figure class="video-item">
+            <div class="video-frame">
+              <button type="button" class="video-facade" data-yt="pLyHsqj-kt8" aria-label="Play Thailand Video">
+                <img src="https://i.ytimg.com/vi/pLyHsqj-kt8/sddefault.jpg" data-yt-thumb="pLyHsqj-kt8" referrerpolicy="no-referrer" alt="Thailand Video Thumbnail" loading="eager" class="yt-crop-43">
+                <span class="video-play"></span>
+              </button>
+            </div>
+            <figcaption>
+              <span id="videoCap1"><strong>태국편</strong> · 홍보대사 팀 제작</span>
+              <a href="https://youtu.be/pLyHsqj-kt8" target="_blank" rel="noopener" class="video-yt-link">YouTube에서 보기 ↗</a>
+            </figcaption>
+          </figure>
+          <figure class="video-item">
+            <div class="video-frame">
+              <button type="button" class="video-facade" data-yt="bUA3AT4qndA" aria-label="Play Vietnam Video">
+                <img src="https://i.ytimg.com/vi/bUA3AT4qndA/maxresdefault.jpg" data-yt-thumb="bUA3AT4qndA" referrerpolicy="no-referrer" alt="Vietnam Video Thumbnail" loading="eager">
+                <span class="video-play"></span>
+              </button>
+            </div>
+            <figcaption>
+              <span id="videoCap2"><strong>베트남편</strong> · 홍보대사 팀 제작</span>
+              <a href="https://youtu.be/bUA3AT4qndA" target="_blank" rel="noopener" class="video-yt-link">YouTube에서 보기 ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
     </section>
 
     <!-- 04 TIMELINE & CREDENTIALS -->
@@ -3884,7 +3899,7 @@
             </div>
             <div class="rs-entry-meta">전북대학교 · 순참여 48명(서울 답사 21명) · 부안 세미나 100여 명(1,000만 원) · 만족도 91.1%</div>
             <ul class="rs-list">
-              <li>약 200만 원 규모 취업역량 프로그램과 서울 궁궐 조경 현장답사(학생 20명·인솔 교원 1명)의 기획, 예산 산출, 차량·식비 업체 협의, 안전 계획, 현장 인솔, 결과보고 및 정산까지 단독 운영</li>
+              <li>약 200만 원 규모 취업역량 프로그램과 서울 궁궐 조경 현장답사(학생 20명·인솔 교원 1명)의 기획, 예산 산출, 차량·식비 업체 협의, 안전 계획, 현장 인솔, 결과보고 및 정산까지 주도 운영</li>
               <li>새만금 수목원·정부세종청사 답사와 100명 규모 부안 조경세미나를 포함해 전 일정 안전사고 없이 마무리</li>
             </ul>
           </article>
@@ -4197,17 +4212,13 @@
       <div class="drawer-gallery" id="drawerGallery"></div>
 
       <div class="drawer-archive-wrap" id="drawerArchiveWrap">
-        <details class="archive-collapsible" id="archiveDetails">
-          <summary class="archive-summary-btn" id="archiveSummaryBtn">
-            <span id="drawerArchiveTitle">전체 설계 도판 21종 보기 (선택 열람)</span>
-            <span class="archive-summary-hint" id="drawerArchiveHint">클릭하여 펼치기 ▾</span>
-          </summary>
-          <div class="archive-collapsible-body">
-            <div class="archive-tabs" id="archiveTabs"></div>
-            <div class="archive-note" id="archiveNote"></div>
-            <div class="archive-grid" id="archiveGrid"></div>
-          </div>
-        </details>
+        <div class="drawer-archive-header">
+          <div class="drawer-section-title" style="margin-bottom:0;" id="drawerArchiveTitle">설계 프로세스 · 발표 덱 · 최종 판넬 아카이브</div>
+          <span class="drawer-archive-hint" id="drawerArchiveHint">이미지를 클릭하면 크게 확대해 볼 수 있습니다</span>
+        </div>
+        <div class="archive-tabs" id="archiveTabs"></div>
+        <div class="archive-note" id="archiveNote"></div>
+        <div class="archive-grid" id="archiveGrid"></div>
       </div>
 
       <div class="drawer-meta-grid">
@@ -4327,8 +4338,8 @@
         ]
       ],
       "aboutQuote": "“도면을 읽던 눈으로 현장의 변수를 먼저 찾고, <span>마지막 영수증 한 장과 현장 동선 한 걸음까지 사고 없이 마감합니다.</span>”",
-      "aboutBody1": "생태조경디자인학을 전공하고 건축공학을 부전공했으며, 서울대학교 조경학과 교류수학을 통해 도면·공정·동선의 물리적 제약을 구조적으로 푸는 훈련을 쌓았습니다.",
-      "aboutBody2": "학과 행정 현장에서 5개 재원 1억 382만 원 사업비 집행·정산(5,000만 원 강의실 환경개선 시설공사 포함), 682.1만 원 기자재 조달·KORUS 고정자산 등록, 공문 200건+ 처리와 특강·현장답사·100명 규모 세미나를 총괄하며 규정 검증과 공정 통제로 감사 지적 0건·안전사고 0건을 유지하고 있습니다.",
+      "aboutBody1": "전북대학교에서 생태조경디자인학을 전공하고 건축공학을 부전공했으며, 서울대학교 조경학과 국내 학사교류를 통해 도면과 공간이 사용자의 동선과 경험을 만드는 방식을 설계로 훈련했습니다.",
+      "aboutBody2": "설계실에만 머물지 않고 예산과 일정이 움직이는 현장으로 역량을 넓혔습니다. 현재 학과 현장에서 5개 재원 약 1억 382만 원 사업비 집행·정산(5,000만 원 강의실 환경개선 시설공사 당선·추진 포함), 682.1만 원 기자재 조달·KORUS 자산 등록, 200건+ 공문·행정 조율과 특강·현장답사·100명 규모 세미나 운영을 맡아 기획의 첫 단계부터 사후 정산까지 사고 없이 완결하고 있습니다.",
       "strengths": [
         {
           "num": "STRENGTH 01 · BUDGET & FACILITIES",
@@ -4348,7 +4359,7 @@
         {
           "num": "STRENGTH 04 · STAKEHOLDER ALIGNMENT",
           "title": "다수 이해관계자를 조율하는 마감 리더십",
-          "desc": "학내 유관부서·교수진·외부 강사·시공업체 간 KORUS·Oasis·JST 공문 200건+를 기한 내 조율했으며, 44명 해외 활동단 기록집 『전빛이야기』 기획·완간과 해외 대표단 의전·현지 영어 PT까지 끝까지 이끌었습니다."
+          "desc": "학내 유관부서·교수진·외부 강사·시공업체 간 KORUS·Oasis·JST 공문 200건+를 기한 내 조율했으며, 44명 해외 활동단 기록집 『전빛이야기』 기획·편집 완간과 해외 대표단 의전·현지 영어 PT까지 끝까지 이끌었습니다."
         }
       ],
       "jobfitKicker": "CAPABILITY MATRIX · 주요 업무 영역별 실무 근거",
@@ -4359,7 +4370,33 @@
         "실무 수행 및 문제 해결 경험",
         "검증된 성과"
       ],
-      "jobfitRows": [],
+      "jobfitRows": [
+        [
+          "사업 예산 편성·시설공사·정산",
+          "지출 규정이 상이한 5개 재원(강의실 환경개선·국립대학육성·글로컬·대학회계·PBL)의 증빙 기준을 집행 전 사전 분류하고, 5,000만 원 시설공사 견적·기자재 구매 실무 총괄",
+          "총 1억 382만 원 집행 · 감사 지적 0건"
+        ],
+        [
+          "구매·조달·비교견적 및 자산관리",
+          "대학 전체 4,774.5만 원 인프라 교체 사업 중 학과 배정분 전담 — 설계 실습 사양 기준으로 규격서·비교견적 검증 후 실물 검수·세금계산서·KORUS 고정자산 등록",
+          "682.1만 원 조달 · 자산 등록 무결점 100%"
+        ],
+        [
+          "현장 일정·동선·안전 리스크 관리",
+          "전문가 특강 9회·현장답사 4회(새만금·세종·서울 궁궐 21명)·부안 조경세미나(100여 명, 1,000만 원)의 업체 협의·이동 동선·안전 변수 사전 점검",
+          "순참여 48명 · 만족도 91.1% · 사고 0건"
+        ],
+        [
+          "유관부서·외부 이해관계자 마감 조율",
+          "학내 유관부서·교수진·외부 강사 간 KORUS·Oasis·JST 공문 처리 및 44명 해외 활동단 개별 인터뷰·편집 일정을 역산 관리해 『전빛이야기』 기획·편집 완간",
+          "공문 200건+ 처리 · 44명 기록집 기한 완간"
+        ],
+        [
+          "공간·도면 이해 기반 기획·문제 해결",
+          "생태조경디자인(전공 4.28)·건축공학 부전공 기반, 서울대 교류수학 ‘CAMP+US’에서 600mm 3단 구조로 면적·층고·채광 제약 동시 해결",
+          "서울대 LAAS 동문상 우수상 · A+ 설계"
+        ]
+      ],
       "projectsLabel": "02 — FEATURED PROJECTS",
       "projectsTitle": "핵심 <span class=\"spaced\">프로젝트</span>",
       "filters": [
@@ -4402,41 +4439,45 @@
           "note": "취업역량 프로그램 순참여 48명 · KORUS · Oasis · JST 공문 200건+ 기한 내 처리"
         }
       ],
-      "activitiesLabel": "03 — KEY SCENES",
-      "activitiesTitle": "현장 실행 <span class=\"spaced\">하이라이트</span>",
+      "activitiesLabel": "03 — LEADERSHIP & ACTIVITIES",
+      "activitiesTitle": "협업·현장 <span class=\"spaced\">활동</span>",
       "videoLabel": "VIDEO WORK · STUDENT AMBASSADOR TEAM",
       "videoHeading": "태국편 · 베트남편 홍보 영상",
       "videoBadge": "홍보대사 팀 제작",
-      "videoSub": "",
+      "videoSub": "태국편과 베트남편 영상은 대학 홍보대사 팀에서 기획·제작을 총괄한 콘텐츠입니다. 개인 직접 기획·편집한 『전빛이야기』 기록집 제작은 국제교류 프로젝트 상세 내용에서 확인할 수 있습니다.",
       "videoCap1": "<strong>태국편</strong> · 홍보대사 팀 제작",
       "videoCap2": "<strong>베트남편</strong> · 홍보대사 팀 제작",
       "videoYtLink": "YouTube에서 보기 ↗",
-      "timelineLabel": "04 — RECENT TRACK RECORD (2024–2026)",
-      "timelineTitle": "최근 3년 <span class=\"spaced\">핵심 이력</span>",
+      "timelineLabel": "04 — TIMELINE & CREDENTIALS",
+      "timelineTitle": "연도별 <span class=\"spaced\">이력</span>",
       "credentials": [
         {
-          "title": "학력 및 주요 수상",
+          "title": "학력 및 수상",
           "items": [
-            "전북대학교 생태조경디자인학 학사 / 건축공학 부전공 (전체 3.92 · 전공 4.28 · 석차 9/29등)",
+            "전북대학교 생태조경디자인학 학사 / 건축공학 부전공 (전체 3.92 · 전공 4.28 · 138학점)",
             "전북대학교 2024학년도 전기 우수졸업생 총장상 (2025.02)",
             "서울대학교 조경학과 국내 학사교류 수료 (2022.2학기 · 평점 3.90/4.5)",
-            "서울대 LAAS 동문상 우수상 (2022.12)"
+            "서울대 LAAS 동문상 우수상 (2022.12) · 교내 에세이 우수상 (2024.06)",
+            "좋은수업 에세이 교양우수상 (2021.12) · 혁신교육원 HRC 기숙형 장학생 (2021.09~)"
           ]
         },
         {
-          "title": "자격 및 어학",
+          "title": "자격 및 교육 수료",
           "items": [
-            "건축기사 · 건설안전기사 필기 합격 (실기 취득 준비 중)",
-            "영어 OPIc IM3 (2025.02 – 2027.02)",
-            "서비스매니저 2급 (한국능률협회인증원/KCDI, 2024.09)"
+            "Claude Academy ‘AI Fluency: Framework and Foundations’ 수료 (2026.12 · <a href=\"https://academy.claude.com/verify/e17c1dbb35196ea54a44ccb4674beff9\" target=\"_blank\" rel=\"noopener\" class=\"cred-verify-link\">수료증 검증 ↗</a>)",
+            "서비스매니저 2급 (한국능률협회인증원/KCDI, 2024.09)",
+            "응급처치 일반과정 수료 (CPR·AED, 대한적십자사)",
+            "필리핀 University of San Jose-Recoletos 해외 영어 어학연수 수료 (2023.01–02)",
+            "국제협력부 JBNU Exchange Buddy 프로그램 수료 (30시간+)"
           ]
         },
         {
-          "title": "실무 도구",
+          "title": "언어 및 실무 도구",
           "items": [
-            "행정·회계 시스템: KORUS · Oasis · JST 공문·예산·고정자산 관리",
-            "문서·데이터: MS Excel · PowerPoint · 한글/MS Word",
-            "공간·그래픽·영상: Rhino 3D · Adobe Photoshop(전문가) · Illustrator · DaVinci Resolve"
+            "한국어 (원어민) · 영어 (OPIc IM3, 2025.02–2027.02) · 스페인어 기초 (초급스페인어 A+)",
+            "행정·ERP: KORUS · Oasis · JST 공문/예산/자산 시스템",
+            "문서·데이터: MS Excel(고급), 한글/MS Word(고급), MS PowerPoint(중~고급)",
+            "공간설계·그래픽·영상: Adobe Photoshop(전문가), Adobe Illustrator, Rhino 3D, DaVinci Resolve(숏폼·홍보 영상 편집)"
           ]
         }
       ],
@@ -4450,8 +4491,8 @@
         "cardCta": "판단·세부내역 보기 →",
         "rowCta": "세부내역 보기 →",
         "close": "닫기 ✕",
-        "archiveTitle": "전체 설계 도판 21종 보기 (선택 열람)",
-        "archiveHint": "클릭하여 펼치기 ▾",
+        "archiveTitle": "설계 프로세스 · 발표 덱 · 최종 판넬 아카이브",
+        "archiveHint": "이미지를 클릭하면 크게 확대해 볼 수 있습니다",
         "metaCat": "구분",
         "metaRole": "주요 성과",
         "secOverview": "프로젝트 개요",
@@ -4459,13 +4500,13 @@
         "secTeamRole": "COLLABORATION · 팀·기관 협업 범위",
         "secDecisions": "DECISION LOG · 터진 변수 → 내린 기준 → 막아낸 손실",
         "secPoints": "세부 실행 및 검증 내역",
-        "secPress": "언론 보도 · 현장 아카이브 링크",
+        "secPress": "언론 보도 · PRESS COVERAGE",
         "secChips": "핵심 역량 · 도구",
         "decProblem": "터진 변수",
         "decWhy": "내린 기준",
         "decOut": "막아낸 손실",
         "pressCta": "기사 보기 ↗",
-        "pressBlockPrefix": "언론 보도 · 영상 아카이브",
+        "pressBlockPrefix": "언론 보도 · PRESS COVERAGE",
         "pressCountSuffix": "건",
         "actDetailCta": "상세 아카이브 보기 →"
       }
@@ -4777,7 +4818,7 @@
           },
           {
             "k": "막아낸 손실",
-            "text": "서울대 LAAS 동문상 우수상 수상 · 졸업설계 ‘INSIDE OUT’ A+ (전체 21종 도판 선택 열람)",
+            "text": "서울대 LAAS 동문상 우수상 수상 · 졸업설계 ‘INSIDE OUT’ A+ (설계 도판 아카이브)",
             "result": true
           }
         ],
@@ -4870,16 +4911,6 @@
             "outlet": "아세안익스프레스",
             "title": "정태현 전북대 총학생회장 “랑싯대 공연, 우정의 문 활짝 열었다”",
             "url": "https://www.aseanexpress.co.kr/news/article.html?no=10148"
-          },
-          {
-            "title": "태국편 홍보 영상 보기 (홍보대사 팀 제작 · YouTube)",
-            "source": "YouTube 아카이브",
-            "url": "https://youtu.be/pLyHsqj-kt8"
-          },
-          {
-            "title": "베트남편 홍보 영상 보기 (홍보대사 팀 제작 · YouTube)",
-            "source": "YouTube 아카이브",
-            "url": "https://youtu.be/bUA3AT4qndA"
           }
         ],
         "myRoleTag": "기록집 『전빛이야기』 기획·편집 총괄 · 영어 PT/MC",
@@ -4921,64 +4952,150 @@
     },
     "ACTIVITIES_LIST": [
       {
-        "org": "전북대학교 생태조경디자인학과",
-        "period": "2026.03 – 현재",
-        "title": "현장·시설 운영 통제 (5,000만 원 강의실 공사 · 부안 세미나 100여 명)",
-        "image": "@PHOTO:buanSeminar",
-        "imageCaption": "부안 현장견학 실습 및 조경세미나(100여 명 규모) 현장 총괄",
-        "desc": "5,000만 원 강의실 환경개선 시설공사 견적·기자재 구매 실무와 부안 조경세미나(100여 명), 서울 궁궐 답사(21명), 새만금 수목원 조성현장 답사 등 현장 일정·이동 동선·안전 변수를 사전 통제해 안전사고 0건으로 마감했습니다.",
+        "org": "대학 홍보대사 ‘전율’ 24기 영상팀",
+        "period": "2024.03 – 2025.02",
+        "title": "홍보대사 팀 영상 프로젝트(100만+ 뷰) 및 해외 대표단 의전·캠퍼스 투어",
+        "image": "@PHOTO:festivalBooth",
+        "imageCaption": "대동제 공식 SNS 이벤트 부스 및 한복 의전",
+        "desc": "대학 홍보대사 영상팀 소속으로 공식 SNS 숏폼·홍보 영상의 팀 단위 기획·촬영·편집에 참여해 단일 콘텐츠 조회수 100만 회 돌파 및 공식 SNS 팔로워 약 1만 명 증가에 기여했습니다. 베트남 퀴논시 대표단 등 외국인 VIP 캠퍼스 의전, 예비 대학생 대상 학과·캠퍼스 투어 및 대동제 부스 운영을 수행했습니다.",
         "extraImages": [
           {
-            "src": "@PHOTO:saemangeumSite",
-            "caption": "새만금 수목원 조성현장(공사 현장) 답사 및 안전·일정 운영"
+            "src": "assets/8009517afa8a.jpg",
+            "caption": "해외 대표단 방문 공식 의전 및 동선 안내"
+          },
+          {
+            "src": "assets/db8cac6d2313.jpg",
+            "caption": "고등학생 대상 학과 투어 직접 기획 및 현장 진행"
           }
         ],
         "tags": [
-          "현장 안전 0건",
-          "5,000만 시설공사",
-          "100명 규모 세미나"
-        ]
-      },
-      {
-        "org": "대학 홍보대사 ‘전율’ 24기",
-        "period": "2024.10",
-        "title": "베트남 퀴논시 방문 대표단 공식 의전 및 캠퍼스 동선 안내",
-        "image": "assets/8009517afa8a.jpg",
-        "imageCaption": "베트남 빈딘성 퀴논시 방문 대표단 공식 의전 및 동선 안내",
-        "desc": "해외 지방정부 대표단 방문 시 캠퍼스 주요 거점 동선과 시간표를 사전 점검하고 공식 의전을 수행해 대외 행사 진행의 완성도를 높였습니다.",
-        "extraImages": [],
-        "tags": [
+          "팀 영상 100만+ 뷰",
+          "SNS 팔로워 +1만 기여",
           "해외 대표단 의전",
-          "대외협력",
-          "현장 동선 관리"
+          "캠퍼스·학과 투어"
         ]
       },
       {
-        "org": "대학 홍보대사 ‘전율’ 24기",
-        "period": "2024.03 – 2025.02",
-        "title": "문회루 고등학생 대상 학과 투어 기획 및 현장 리딩",
-        "image": "assets/db8cac6d2313.jpg",
-        "imageCaption": "고등학생 대상 학과 투어 직접 기획 및 현장 진행",
-        "desc": "방문 고등학생 대상 학과·캠퍼스 투어 코스를 직접 기획하고, 다수 인원의 이동 안전과 질의응답을 현장에서 리딩했습니다.",
-        "extraImages": [],
-        "tags": [
-          "현장 기획·리딩",
-          "단체 동선 통제",
-          "커뮤니케이션"
-        ]
-      },
-      {
-        "org": "국제화역량활동단 ‘전빛’",
+        "org": "전북대학교 국제화역량활동단 ‘전빛’",
         "period": "2024.07",
-        "title": "베트남 퀴논시 현지 학생 대상 유학 설명회 영어 PT 발표",
+        "title": "현지 기관·한인기업 교류 및 입시·유학 PT (태국 · 베트남)",
         "image": "assets/dd25a6b24bff.jpg",
-        "imageCaption": "베트남 퀴논시 레퀴동 영재고 등 현지 학생 대상 유학 설명회 영어 PT",
-        "desc": "태국 방콕과 베트남 퀴논의 대학·중고교를 순회하며 현지 학생 눈높이에 맞춘 장학·한옥 캠퍼스 중심 영어 유학 설명회 PT와 공식 행사 MC·통역을 수행했습니다.",
-        "extraImages": [],
+        "imageCaption": "베트남 퀴논시 현지 학생 대상 입시·유학 PT 발표",
+        "desc": "태국(랑싯대·싸라윗타야고)과 베트남 퀴논시(퀴논대·세종어학당·레퀴동고) 현지에서 K-문화 콘서트를 기획·운영하고 전북대 입시·유학 설명회(PT)를 직접 발표했습니다. 퀴논시 지자체 및 현지 진출 한인기업(CJ비나아그리·셀플러스) 탐방·간담회에 참여해 해외 실무 이해와 글로컬 소통 역량을 확장했습니다.",
         "tags": [
-          "영어 PT · MC",
-          "해외봉사 176시간",
-          "언론보도 3건"
+          "입시·유학 PT 발표",
+          "K-문화 콘서트 기획",
+          "퀴논시·CJ비나아그리·셀플러스 교류"
+        ],
+        "pressLinks": [
+          {
+            "outlet": "아세안익스프레스",
+            "title": "태국 랑싯대서 전북대 ‘전빛’ 한국문화공연...숨이 멈췄다",
+            "url": "https://www.aseanexpress.co.kr/news/article.html?no=10147"
+          },
+          {
+            "outlet": "아세안익스프레스",
+            "title": "랑싯대 학생들 “전북대, K-POP과 태권도-사물놀이 공연 강렬”",
+            "url": "https://www.aseanexpress.co.kr/news/article.html?no=10149"
+          },
+          {
+            "outlet": "아세안익스프레스",
+            "title": "정태현 전북대 총학생회장 “랑싯대 공연, 우정의 문 활짝 열었다”",
+            "url": "https://www.aseanexpress.co.kr/news/article.html?no=10148"
+          }
+        ]
+      },
+      {
+        "org": "국제협력부 교환학생 버디 & 캠퍼스 교류",
+        "period": "2021.09 – 2022.08",
+        "title": "외국인 유학생 정착 지원 및 다문화 교류",
+        "image": "assets/c495845cd718.jpg",
+        "imageCaption": "버디 활동 일지",
+        "desc": "말레이시아·베트남 교환학생 3명의 전담 버디로서 매주 정기 모임을 갖고 학사 안내, 전주 한옥마을 및 문회루 문화 체험, 환송 행사를 함께했습니다. 한국인 재학생 80명과 외국인 교환학생 약 124명이 참여한 국제협력부 ‘JBNU Exchange Buddy’(주 1회·총 30시간 이상 이수 기준) 프로그램을 마쳐 수료증을 취득했고, 멘토링 박람회에서 팀 ‘레트로’의 한옥마을 체험·자유 팀 활동 등 운영 사례를 발표했습니다.",
+        "tags": [
+          "유학생 3명 전담",
+          "30시간+ 이수·수료증",
+          "한옥·문회루 문화체험",
+          "멘토링 박람회 발표"
+        ]
+      },
+      {
+        "org": "교내 산악회 (인공암벽 클라이밍)",
+        "period": "2021 – 2023",
+        "title": "등산·인공암벽 클라이밍과 도예 작품 ‘MOUNT-H’",
+        "image": "@PHOTO:climbing",
+        "imageCaption": "실내 인공암벽 클라이밍 수련 현장",
+        "desc": "산악회에서 종주 등산과 실내 인공암벽 클라이밍을 수련하며 체력과 문제 해결 집중력을 길렀습니다. 암벽의 입체적인 리듬과 등반 과정에서 체감한 에너지는 도예 작업 ‘MOUNT-H’의 조형적 출발점이 되었습니다.",
+        "tags": [
+          "인공암벽 클라이밍",
+          "도예 작품 MOUNT-H",
+          "도전·집중력"
+        ],
+        "drawerCta": "도예 작품 ‘MOUNT-H’ 보기 →",
+        "drawerDetail": {
+          "tag": "ACTIVITY ARCHIVE · CERAMIC WORKS",
+          "title": "등산·인공암벽 클라이밍과 도예 작품 ‘MOUNT-H’",
+          "subtitle": "2021 – 2023 · 교내 산악회 활동에서 출발한 도예 조형 시리즈",
+          "categoryLabel": "산악회 · 도예 작품 아카이브",
+          "role": "도예 작품 ‘MOUNT-H’ 3종 제작",
+          "summary": "교내 산악회에서의 종주 등산과 실내 인공암벽 클라이밍을 통해 체감한 산의 능선과 입체적인 에너지를 도예 작품 시리즈 ‘MOUNT-H’로 풀어냈습니다. 등반 과정에서 마주한 세 가지 시선(분지에서 올려다본 하늘, 측면의 겹겹이 포개진 강산, 정상에서 내려다본 경관)을 색소지 적층과 판 성형 기법으로 조형화했습니다.",
+          "galleryLayout": "slides",
+          "images": [
+            {
+              "src": "assets/0b9572a719d9.jpg",
+              "caption": "MOUNT-H Plans — 도예 조형 3종 기획 도면 (산, 분지에서 올려다 보다 / 겹겹이 포개진 강산 / 산, 정상에서 내려다 보다)",
+              "fit": "contain"
+            },
+            {
+              "src": "assets/1d767b2e7416.jpg",
+              "caption": "「산, 정상에서 내려다 보다」 제작 과정(청색·회색 색소지 적층 및 석고판 판 성형) 및 제작 후기",
+              "fit": "contain"
+            },
+            {
+              "src": "assets/71c5879c0021.jpg",
+              "caption": "MOUNT-H CONCEPT PHOTO — 자연광 아래 연출한 도예 컵 및 산맥 트레이 실물 컨셉 컷",
+              "fit": "contain"
+            }
+          ],
+          "points": [
+            "작품 1 · 산, 분지에서 올려다 보다: 분지에 누워 하늘을 바라볼 때 사방을 둘러싼 산의 경관을 반지름 12.5cm·두께 5mm의 원판 3개가 겹쳐지는 형태로 표현",
+            "작품 2 · 겹겹이 포개진 강산: 측면에서 바라본 겹겹의 산세와 산에서 흐르는 물의 리듬을 최장 지름 30cm의 납작한 타원형 트레이 속 수직 조형과 바닥 곡선으로 구현",
+            "작품 3 · 산, 정상에서 내려다 보다: 정상에 올랐을 때의 장엄한 경관을 바닥 지름 10cm·높이 13cm 규격의 컵으로 제작하며, 청색+회색 계열의 명도 차이가 다른 세 가지 색소지를 비규칙적으로 겹치고 아래에서 위로 눌러 산의 형상을 연출",
+            "제작 기법 및 성취: 5mm 두께의 옆면·바닥·손잡이를 각각 성형해 석고판 위에서 건조한 뒤 판 성형 기법으로 정교하게 접합해 ‘MOUNT-H’ 시리즈를 완성"
+          ],
+          "chips": [
+            "도예 작품 MOUNT-H",
+            "색소지 적층",
+            "판 성형 기법",
+            "산악회 · 인공암벽 클라이밍"
+          ]
+        }
+      },
+      {
+        "org": "여자축구동아리 ‘제우스’ & 2023 K리그 퀸컵",
+        "period": "2022 – 2024",
+        "title": "2023 K리그 퀸컵(K-WIN CUP) 전북 대표팀 출전",
+        "image": "@PHOTO:kwinCup",
+        "imageCaption": "2023 K리그 퀸컵(K-WIN CUP) 전북 팀 단체",
+        "desc": "교내 여자축구동아리 ‘제우스’에서 꾸준한 훈련을 통해 조직력과 경기 감각을 익혔으며, 2023 K리그 퀸컵(K-WIN CUP)에 전북 팀 수비수로 출전해 팀원들과 함께 경기를 완주하며 강한 협업 정신을 체득했습니다.",
+        "tags": [
+          "2023 K리그 퀸컵 출전",
+          "수비수 포지션",
+          "팀워크·조직력"
+        ]
+      },
+      {
+        "org": "전공알림단 · 멘토링 · 환경/학생자치 리더십",
+        "period": "2021 – 2024",
+        "title": "고교 10곳 전공 강연 · 재학생 멘토링(36시간) · UNEP Angel 33기 부원·34기 회장",
+        "image": "@PHOTO:nightTeam",
+        "imageCaption": "해외 어학연수 및 다국적 팀 크루 협업 네트워킹",
+        "desc": "전공알림단으로서 고등학교 10여 곳을 방문해 진로·전공 강연을 진행했고, 취업지원과 재학생 멘토링 멘토(신입생 3명 대상 13회·36시간)와 학사관리과 모니터링단 2기(수업 제도 개선 제안)로 활동했습니다. 필리핀 산호세 대학교 어학연수와 UNEP Angel 전북지부 지부장, 단과대학생회 정책기획부 활동을 통해 다국적 소통과 조직 운영 역량을 쌓았습니다.",
+        "tags": [
+          "고교 10곳 강연",
+          "멘토링 13회·36시간",
+          "UNEP Angel 지부장",
+          "필리핀 어학연수"
         ]
       }
     ],
@@ -4986,23 +5103,49 @@
       {
         "year": "2026",
         "bullets": [
-          "<strong>전북대학교 생태조경디자인학과 조교 (예산·시설·조달·현장 운영)</strong> — 5개 재원 1억 382만 원 사업비 통제(5,000만 원 강의실 환경개선 시설공사 포함), 학과 기자재 682.1만 원 조달·KORUS 자산 등록(감사 지적 0건), 특강 9회·현장답사 4회·부안 세미나 100여 명(안전사고 0건) 및 KORUS·Oasis·JST 공문 200건+ 처리 (2026.03–현재)",
-          "<strong>자격 취득 준비</strong> — 건축기사 · 건설안전기사 필기 합격 (실기 취득 준비 중)"
+          "<strong>전북대학교 생태조경디자인학과 조교 (사업·예산·시설·현장 PM)</strong> — 5개 재원 1억 382만 원 사업비 운영(5,000만 원 강의실 환경개선 당선·시설공사 추진 포함), 학과 기자재 682.1만 원 조달·KORUS 자산 등록(감사 지적 0건), 특강 9회·현장답사 4회·부안 세미나 100여 명(안전사고 0건) 및 KORUS·Oasis·JST 공문 200건+ 처리 (2026.03–현재)"
         ]
       },
       {
         "year": "2025",
         "bullets": [
-          "<strong>전북대학교 생태조경디자인학과 졸업 · 건축공학 부전공 (우수졸업생 총장상 수상)</strong> — 전체 평점 3.92/4.5, 전공 평점 4.28/4.5(석차 9/29등), 졸업설계 『INSIDE OUT』 A+ (2025.02)",
+          "<strong>전북대학교 생태조경디자인학과 졸업 · 건축공학 부전공 (우수졸업생 총장상 수상)</strong> — 전체 평점 3.92/4.5(138학점·93.40점), 전공 평점 4.28/4.5(석차 9/29등), 해외봉사 176시간·홍보대사 공로 인정 (2025.02)",
           "<strong>영어 OPIc IM3 취득</strong> (2025.02–2027.02) 및 <strong>대학 홍보대사 ‘전율’ 24기 수료</strong> (2025.02)"
         ]
       },
       {
         "year": "2024",
         "bullets": [
-          "<strong>국제화역량활동단 ‘전빛’ 태국·베트남 파견</strong> — 유학 설명회 영어 PT·MC·통역, 해외봉사 176시간, 44명 활동 기록집 『전빛이야기』 기획·완간 및 언론 3건 보도 (2024.07)",
-          "<strong>대학 홍보대사 ‘전율’ 24기 활동</strong> — 베트남 퀴논시 대표단 공식 의전(10월), 고교생 학과 투어 기획·리딩, 팀 홍보 영상 100만+ 뷰 참여 (2024.03–2025.02)",
-          "<strong>서비스매니저 2급 취득</strong> (2024.09)"
+          "<strong>국제화역량활동단 ‘전빛’ 태국·베트남 파견</strong> — 유학 설명회 영어 PT·MC, 해외봉사 176시간, 44명 활동 기록집 『전빛이야기』 기획·편집 완간 및 언론 3건 보도 (2024.07)",
+          "<strong>졸업작품·논문 ‘INSIDE OUT’ 발표 (A+)</strong> 및 <strong>대학 홍보대사 ‘전율’ 24기 영상팀</strong> 활동 (팀 영상 100만+ 뷰, 2024.03–2025.02)",
+          "<strong>서비스매니저 2급 취득</strong> (9월), <strong>베트남 퀴논시 대표단 의전</strong> (10월) 및 <strong>교내 에세이 공모전 우수상</strong> 수상 (6월)"
+        ],
+        "items": []
+      },
+      {
+        "year": "2023",
+        "bullets": [
+          "<strong>취업지원과 재학생 멘토링 멘토</strong> — 신입생 3명 대상 13회(36시간) 운영 및 박람회 발표 (1학기)",
+          "<strong>건축공학 부전공 이수 시작</strong> 및 <strong>전공알림단</strong> 고교 10여 곳 방문 강연 (2023.03–2024.06)",
+          "<strong>필리핀 University of San Jose-Recoletos 어학연수 수료</strong> (1–2월, 3학점 Pass) 및 <strong>2023 K리그 퀸컵</strong> 전북 팀 출전 (10월)"
+        ]
+      },
+      {
+        "year": "2022",
+        "bullets": [
+          "<strong>서울대학교 조경학과 국내 학사교류 수료</strong> (2학기, 평점 3.90/4.5) — 「조경설계 1」 A+ (‘CAMP+US’, <strong>LAAS 동문상 우수상</strong>) · 「도예의기초」 A+ (‘MOUNT-H’)",
+          "<strong>국제협력부 JBNU Exchange Buddy 수료</strong> (30시간+ 이수증 취득, 2022.08)"
+        ]
+      },
+      {
+        "year": "2021",
+        "bullets": [
+          "<strong>전북대학교 생태조경디자인학과 입학</strong>",
+          "<strong>UNEP Angel 전북지부 지부장</strong> 및 <strong>환경생명자원대학 단과대학생회 ‘정음’ 정책기획부</strong> 활동",
+          "<strong>좋은수업 에세이 교양 우수상</strong> 수상 (2학기) 및 <strong>국제협력부 International Buddy</strong> 시작"
+        ],
+        "items": [
+          "<strong>학사관리과 학생 모니터링단 2기</strong> — 교내 수업 운영 모니터링 및 학사 제도 개선 의견 제안 (2021.09–12)"
         ]
       }
     ]
@@ -5092,7 +5235,33 @@
         "Execution & Problem-Solving Experience",
         "Verified Outcome"
       ],
-      "jobfitRows": [],
+      "jobfitRows": [
+        [
+          "Budgeting, Facilities & Settlement",
+          "Pre-mapped distinct audit rules across 5 funding sources (Classroom Renovation, National Univ. Dev., Glocal, Univ. Account, PBL) and led KRW 50M facility quotation & procurement",
+          "KRW 103.82M Managed · 0 Audit Findings"
+        ],
+        [
+          "Procurement & ERP Asset Mgmt",
+          "Owned KRW 6.82M departmental share within a KRW 47.75M campus upgrade—verified specs & comparative quotes, inspected deliveries, settled tax invoices & registered KORUS assets",
+          "KRW 6.82M Procured · 100% Accuracy"
+        ],
+        [
+          "Field Schedule & Safety Control",
+          "Planned budgets, vendor terms, transit buffers & safety checks for 9 lectures, 4 field trips (Seoul 21 pax, Saemangeum, Sejong) & 100-person Buan seminar (KRW 10M)",
+          "48 Unique Pax · 91.1% Sat. · 0 Incidents"
+        ],
+        [
+          "Stakeholder & Deadline Alignment",
+          "Processed 200+ KORUS/Oasis/JST documents across internal/external parties; backward-scheduled 44 individual interviews to lead-publish ‘Jeonbit Story’ on time",
+          "200+ Official Docs · 44-Member Book"
+        ],
+        [
+          "Spatial & Design-Based Planning",
+          "Solved conflicting site area, ceiling height & daylight limits via a 600mm 3-tier structure in SNU studio project ‘CAMP+US’ (A+) & graduation design ‘INSIDE OUT’ (A+)",
+          "SNU LAAS Excellence Prize · Rhino 3D"
+        ]
+      ],
       "projectsLabel": "02 — FEATURED PROJECTS",
       "projectsTitle": "FEATURED <span class=\"spaced\">PROJECTS</span>",
       "filters": [
@@ -5135,41 +5304,45 @@
           "note": "48 unique participants · 200+ KORUS, Oasis & JST documents processed on schedule"
         }
       ],
-      "activitiesLabel": "03 — KEY SCENES",
-      "activitiesTitle": "ON-SITE <span class=\"spaced\">HIGHLIGHTS</span>",
+      "activitiesLabel": "03 — LEADERSHIP & ACTIVITIES",
+      "activitiesTitle": "LEADERSHIP & <span class=\"spaced\">ACTIVITIES</span>",
       "videoLabel": "VIDEO WORK · STUDENT AMBASSADOR TEAM",
       "videoHeading": "Thailand & Vietnam Promotional Videos",
       "videoBadge": "Ambassador Team Production",
-      "videoSub": "",
+      "videoSub": "The Thailand and Vietnam videos were produced by the JBNU Student Ambassador video team. My solo project—editing and publishing the 44-member book ‘Jeonbit Story’—is detailed under Project 03.",
       "videoCap1": "<strong>Thailand Edition</strong> · Ambassador Team Production",
       "videoCap2": "<strong>Vietnam Edition</strong> · Ambassador Team Production",
       "videoYtLink": "Watch on YouTube ↗",
-      "timelineLabel": "04 — RECENT TRACK RECORD (2024–2026)",
-      "timelineTitle": "RECENT <span class=\"spaced\">TIMELINE</span>",
+      "timelineLabel": "04 — TIMELINE & CREDENTIALS",
+      "timelineTitle": "CAREER <span class=\"spaced\">TIMELINE</span>",
       "credentials": [
         {
           "title": "Education & Honors",
           "items": [
-            "B.S. Ecological Landscape Design / Minor in Architectural Engineering, JBNU (GPA 3.92 · Major 4.28 · Rank 9/29)",
-            "President's Award for Distinguished Graduate, JBNU (Feb 2025)",
-            "Domestic Exchange Student, Dept. of Landscape Architecture, Seoul National Univ. (Fall 2022 · GPA 3.90/4.5)",
-            "SNU LAAS Alumni Award — Excellence Prize (Dec 2022)"
+            "Jeonbuk National University — B.S. Ecological Landscape Design / Minor: Architectural Engineering (GPA 3.92/4.5, Major 4.28/4.5, 138 credits)",
+            "President’s Award for Outstanding Graduate, JBNU (Feb 2025)",
+            "Seoul National University — Domestic Exchange, Landscape Architecture (Fall 2022, GPA 3.90/4.5)",
+            "SNU LAAS Alumni Award Excellence Prize (Dec 2022) · JBNU Essay Excellence Prize (Jun 2024)",
+            "Good Class Essay Excellence Award (Dec 2021) · Honors Residential College (HRC) Scholarship Recipient (Sep 2021–)"
           ]
         },
         {
-          "title": "Certifications & Language",
+          "title": "Certifications & Training",
           "items": [
-            "Engineer Architecture & Engineer Construction Safety — Written Exams Passed (Preparing for Practical)",
-            "English OPIc IM3 (Feb 2025 – Feb 2027)",
-            "Service Manager Level 2 (KCDI, Sep 2024)"
+            "Claude Academy ‘AI Fluency: Framework and Foundations’ (Dec 2026 · <a href=\"https://academy.claude.com/verify/e17c1dbb35196ea54a44ccb4674beff9\" target=\"_blank\" rel=\"noopener\" class=\"cred-verify-link\">Verify ↗</a>)",
+            "Service Manager Level 2 (KCDI, Sep 2024)",
+            "First Aid & CPR/AED General Course (Korean Red Cross)",
+            "University of San Jose-Recoletos (Philippines) — Intensive English Exchange (Jan–Feb 2023)",
+            "JBNU Exchange Buddy Program Certificate (30+ hours)"
           ]
         },
         {
-          "title": "Systems & Tools",
+          "title": "Languages & Tools",
           "items": [
-            "ERP & Admin: KORUS · Oasis · JST (Budget, Official Documents & Fixed Assets)",
-            "Office & Data: MS Excel · PowerPoint · Word / Hancom",
-            "Spatial & Creative: Rhino 3D · Adobe Photoshop (Expert) · Illustrator · DaVinci Resolve"
+            "Korean (Native) · English (OPIc IM3, Feb 2025–Feb 2027) · Spanish (Elementary, A+)",
+            "ERP & Admin: KORUS · Oasis · JST Budget, Asset & Document Systems",
+            "Office & Data: MS Excel (Advanced), MS Word / HWP (Advanced), PowerPoint (Mid-High)",
+            "Spatial & Creative: Adobe Photoshop (Expert), Adobe Illustrator, Rhino 3D, DaVinci Resolve (Video Editing)"
           ]
         }
       ],
@@ -5183,8 +5356,8 @@
         "cardCta": "View Decisions & Details →",
         "rowCta": "View Details →",
         "close": "Close ✕",
-        "archiveTitle": "View Full 21-Plate Design Archive (Optional)",
-        "archiveHint": "Click to expand ▾",
+        "archiveTitle": "Design Process · Presentation Deck · Final Panel Archive",
+        "archiveHint": "Click any plate to zoom in lightbox",
         "metaCat": "Category",
         "metaRole": "Key Result",
         "secOverview": "Project Overview",
@@ -5192,13 +5365,13 @@
         "secTeamRole": "COLLABORATION · Team & Institutional Scope",
         "secDecisions": "DECISION LOG · Conflict → Decision → Result",
         "secPoints": "Execution & Verification Details",
-        "secPress": "PRESS COVERAGE & VIDEO ARCHIVE",
+        "secPress": "PRESS COVERAGE",
         "secChips": "Core Competencies & Tools",
         "decProblem": "Conflict",
         "decWhy": "Decision",
         "decOut": "Result",
         "pressCta": "Read Article ↗",
-        "pressBlockPrefix": "PRESS & VIDEO ARCHIVE",
+        "pressBlockPrefix": "PRESS COVERAGE",
         "pressCountSuffix": " Articles",
         "actDetailCta": "Open Archive →"
       }
@@ -5509,7 +5682,7 @@
           },
           {
             "k": "Result",
-            "text": "SNU LAAS Excellence Prize & Graduation Project A+ (Full 21-plate archive collapsible)",
+            "text": "SNU LAAS Excellence Prize & Graduation Project A+ (Full design plate archive)",
             "result": true
           }
         ],
@@ -5602,16 +5775,6 @@
             "outlet": "ASEAN Express",
             "title": "JBNU Student Council President: ‘Rangsit Showcase Opened Doors of Friendship’",
             "url": "https://www.aseanexpress.co.kr/news/article.html?no=10148"
-          },
-          {
-            "title": "Thailand Promotional Video (Produced by Student Ambassador Team · YouTube)",
-            "source": "YouTube Archive",
-            "url": "https://youtu.be/pLyHsqj-kt8"
-          },
-          {
-            "title": "Vietnam Promotional Video (Produced by Student Ambassador Team · YouTube)",
-            "source": "YouTube Archive",
-            "url": "https://youtu.be/bUA3AT4qndA"
           }
         ],
         "myRoleTag": "Editorial Lead (‘Jeonbit Story’) · English PT & MC",
@@ -5653,64 +5816,150 @@
     },
     "ACTIVITIES_LIST": [
       {
-        "org": "JBNU Dept. of Ecological Landscape Design",
-        "period": "Mar 2026 – Present",
-        "title": "Facility & On-Site Operations (KRW 50M Renovation · 100-Pax Buan Seminar)",
-        "image": "@PHOTO:buanSeminar",
-        "imageCaption": "Buan Field Study & Landscape Seminar (100+ participants) on-site operations",
-        "desc": "Managed vendor quotes and procurement for a KRW 50M classroom renovation while controlling transit routes, schedules, and safety variables across a 100-person seminar and 4 field trips with 0 safety incidents.",
+        "org": "JBNU Student Ambassador ‘Jeonyul’ 24th (Video Team)",
+        "period": "Mar 2024 – Feb 2025",
+        "title": "Team Video Campaigns (1M+ Views) & International VIP Protocol",
+        "image": "@PHOTO:festivalBooth",
+        "imageCaption": "University festival SNS event booth & Hanbok protocol",
+        "desc": "Co-produced official university SNS short-form video campaigns as part of the Ambassador video team—achieving a 1M+ view breakout video and contributing to ~10K official SNS follower growth. Managed VIP protocol for international delegations (incl. Quy Nhon City, Vietnam) and guided campus/department tours.",
         "extraImages": [
           {
-            "src": "@PHOTO:saemangeumSite",
-            "caption": "Saemangeum National Arboretum construction site inspection & safety coordination"
+            "src": "assets/8009517afa8a.jpg",
+            "caption": "Official protocol & route guidance for visiting international delegation"
+          },
+          {
+            "src": "assets/db8cac6d2313.jpg",
+            "caption": "Planning & leading department tour for visiting high school students"
           }
         ],
         "tags": [
-          "0 Safety Incidents",
-          "KRW 50M Facility",
-          "100-Pax Seminar"
-        ]
-      },
-      {
-        "org": "JBNU Student Ambassadors ‘Jeonyul’ (24th)",
-        "period": "Oct 2024",
-        "title": "Official Protocol & Campus Tour for Quy Nhon Delegation, Vietnam",
-        "image": "assets/8009517afa8a.jpg",
-        "imageCaption": "Official protocol & route guidance for visiting Vietnamese municipal delegation",
-        "desc": "Pre-checked campus routes and schedules for the visiting Binh Dinh / Quy Nhon delegation and led official protocol smoothly on site.",
-        "extraImages": [],
-        "tags": [
-          "Official Protocol",
-          "External Relations",
-          "Route Control"
-        ]
-      },
-      {
-        "org": "JBNU Student Ambassadors ‘Jeonyul’ (24th)",
-        "period": "Mar 2024 – Feb 2025",
-        "title": "High School Department Tour Planning & On-Site Leading",
-        "image": "assets/db8cac6d2313.jpg",
-        "imageCaption": "Planned and led campus & department tour for visiting high school students",
-        "desc": "Designed the campus tour itinerary for visiting high school groups and led crowd flow, safety, and Q&A sessions on site.",
-        "extraImages": [],
-        "tags": [
-          "On-Site Leading",
-          "Group Flow Control",
-          "Communication"
+          "1M+ Video Views (Team)",
+          "+10K SNS Followers",
+          "International VIP Protocol",
+          "Campus Tours"
         ]
       },
       {
         "org": "JBNU Global Outreach Corps ‘Jeonbit’",
         "period": "Jul 2024",
-        "title": "English Admissions Presentation in Quy Nhon, Vietnam",
+        "title": "Overseas Admissions PT & Corporate/Municipal Exchange (Thailand & Vietnam)",
         "image": "assets/dd25a6b24bff.jpg",
-        "imageCaption": "English university admissions presentation at Le Quy Don High School, Vietnam",
-        "desc": "Delivered tailored English admissions presentations focusing on scholarships and Hanok campus life across partner universities and secondary schools in Thailand and Vietnam, alongside official MC and interpretation duties.",
-        "extraImages": [],
+        "imageCaption": "Admissions & study-abroad presentation in Quy Nhon, Vietnam",
+        "desc": "Co-organized K-culture showcases and delivered JBNU admissions PTs across Rangsit Univ. & Sarawittaya School (Thailand) and Quy Nhon Univ., King Sejong Institute & Le Quy Don High School (Vietnam). Participated in municipal meetings with Quy Nhon City and field visits to Korean enterprises (CJ Vina Agri, Cellplus).",
         "tags": [
-          "English PT & MC",
-          "176 Volunteer Hrs",
-          "3 Press Articles"
+          "English Admissions PT",
+          "K-Culture Showcase",
+          "Quy Nhon · CJ Vina Agri"
+        ],
+        "pressLinks": [
+          {
+            "outlet": "ASEAN Express",
+            "title": "JBNU ‘Jeonbit’ Korean Cultural Performance at Rangsit University",
+            "url": "https://www.aseanexpress.co.kr/news/article.html?no=10147"
+          },
+          {
+            "outlet": "ASEAN Express",
+            "title": "Rangsit Students Praise JBNU’s K-POP, Taekwondo & Samulnori",
+            "url": "https://www.aseanexpress.co.kr/news/article.html?no=10149"
+          },
+          {
+            "outlet": "ASEAN Express",
+            "title": "JBNU Student Council President on Rangsit Cultural Exchange",
+            "url": "https://www.aseanexpress.co.kr/news/article.html?no=10148"
+          }
+        ]
+      },
+      {
+        "org": "Office of International Affairs · Exchange Buddy",
+        "period": "Sep 2021 – Aug 2022",
+        "title": "International Exchange Student Settlement & Multicultural Programs",
+        "image": "assets/c495845cd718.jpg",
+        "imageCaption": "JBNU Exchange Buddy activity log",
+        "desc": "Mentored 3 exchange students from Malaysia and Vietnam through weekly sessions covering academic orientation, Jeonju Hanok Village cultural tours, and farewell events. Completed the 30+ hour ‘JBNU Exchange Buddy’ certificate program (80 Korean & 124 international students) and presented team case studies at the Mentoring Expo.",
+        "tags": [
+          "3 Exchange Mentees",
+          "30+ Hrs Certificate",
+          "Cultural Immersion",
+          "Mentoring Expo Speaker"
+        ]
+      },
+      {
+        "org": "University Alpine Club (Indoor Climbing)",
+        "period": "2021 – 2023",
+        "title": "Ridge Trekking, Artificial Climbing & Ceramic Series ‘MOUNT-H’",
+        "image": "@PHOTO:climbing",
+        "imageCaption": "Indoor artificial rock climbing training",
+        "desc": "Built endurance and problem-solving focus through ridge trekking and indoor climbing. Translated the physical rhythms and viewpoints experienced on the mountains into the 3-piece ceramic art series ‘MOUNT-H’ (A+ at Seoul National University).",
+        "tags": [
+          "Indoor Climbing",
+          "Ceramic Series MOUNT-H",
+          "SNU Ceramics A+"
+        ],
+        "drawerCta": "View Ceramic Series ‘MOUNT-H’ →",
+        "drawerDetail": {
+          "tag": "ACTIVITY ARCHIVE · CERAMIC WORKS",
+          "title": "Climbing & Ceramic Art Series ‘MOUNT-H’ (SNU A+)",
+          "subtitle": "2021 – 2023 · Sculptural ceramic trilogy inspired by mountain perspectives",
+          "categoryLabel": "Alpine Club · Ceramic Archive",
+          "role": "3-Piece Ceramic Series ‘MOUNT-H’ (A+)",
+          "summary": "Translated three distinct viewpoints encountered during mountain trekking and climbing—looking up from a basin, viewing layered ridges from the side, and overlooking peaks from the summit—into a 3-piece ceramic trilogy using laminated colored clay and slab-building techniques at Seoul National University (A+).",
+          "galleryLayout": "slides",
+          "images": [
+            {
+              "src": "assets/0b9572a719d9.jpg",
+              "caption": "MOUNT-H Plans — Design drawings for the 3-piece ceramic trilogy",
+              "fit": "contain"
+            },
+            {
+              "src": "assets/1d767b2e7416.jpg",
+              "caption": "Making of ‘Looking Down from the Summit’ — Blue/grey colored clay lamination & plaster slab forming",
+              "fit": "contain"
+            },
+            {
+              "src": "assets/71c5879c0021.jpg",
+              "caption": "MOUNT-H Concept Photo — Finished ceramic cup & mountain ridge tray in natural light",
+              "fit": "contain"
+            }
+          ],
+          "points": [
+            "Piece 1 · Looking Up from the Basin: Three overlapping 12.5cm-radius, 5mm-thick circular plates depicting surrounding mountain horizons.",
+            "Piece 2 · Layered Ridges & Streams: 30cm oval tray combining vertical ridge reliefs and flowing concave curves.",
+            "Piece 3 · Looking Down from the Summit: 10cm × 13cm vessel formed by irregularly laminating and pressing three tones of blue-grey clay.",
+            "Craftsmanship: Individually slab-built 5mm walls, bases, and handles dried on plaster boards and precision-joined."
+          ],
+          "chips": [
+            "MOUNT-H Ceramics",
+            "SNU Ceramics A+",
+            "Colored Clay Lamination",
+            "Slab Building"
+          ]
+        }
+      },
+      {
+        "org": "Women’s Football Club ‘Zeus’ & 2023 K-League K-WIN CUP",
+        "period": "2022 – 2024",
+        "title": "2023 K-League K-WIN CUP Jeonbuk Representative Squad",
+        "image": "@PHOTO:kwinCup",
+        "imageCaption": "2023 K-League K-WIN CUP Jeonbuk Representative Team",
+        "desc": "Trained consistently with JBNU’s women’s football club ‘Zeus’ and competed as a defender for the Jeonbuk squad at the 2023 K-League K-WIN CUP, developing resilience, tactical communication, and team discipline.",
+        "tags": [
+          "2023 K-WIN CUP",
+          "Defender",
+          "Team Discipline"
+        ]
+      },
+      {
+        "org": "Major Outreach · Mentoring · Environmental Leadership",
+        "period": "2021 – 2024",
+        "title": "10 High School Lectures · Peer Mentoring (36 Hrs) · UNEP Angel President",
+        "image": "@PHOTO:nightTeam",
+        "imageCaption": "Overseas English exchange & multicultural team collaboration",
+        "desc": "Delivered career and major briefings at 10 high schools as a Major Outreach Ambassador, mentored 3 freshmen across 13 sessions (36 hours), and served on the Academic Monitoring Group. Strengthened cross-cultural communication and organizational leadership through intensive English study in the Philippines, serving as UNEP Angel Jeonbuk Chapter President, and Student Council Policy Planning.",
+        "tags": [
+          "10 High School Lectures",
+          "36-Hr Mentoring",
+          "UNEP Angel President",
+          "Philippines Exchange"
         ]
       }
     ],
@@ -5718,23 +5967,49 @@
       {
         "year": "2026",
         "bullets": [
-          "<strong>Project & Operations Coordinator, JBNU Dept. of Ecological Landscape Design</strong> — Controlled KRW 103.82M across 5 funding sources (incl. KRW 50M classroom renovation), procured KRW 6.82M equipment with KORUS fixed-asset registration (0 audit findings), led 9 lectures, 4 field trips & a 100-person seminar (0 safety incidents), and processed 200+ official documents (Mar 2026 – Present)",
-          "<strong>Certifications in Progress</strong> — Passed written exams for Engineer Architecture & Engineer Construction Safety (preparing for practical exams)"
+          "<strong>Operations & Project Coordinator, Dept. of Ecological Landscape Design, JBNU</strong> — Managed KRW 103.82M across 5 funds (incl. KRW 50M classroom renovation grant), KRW 6.82M procurement & KORUS asset registration (0 audit findings), 9 lectures, 4 field trips, 100-person seminar (0 safety incidents) & 200+ KORUS/Oasis/JST documents (Mar 2026–Present)"
         ]
       },
       {
         "year": "2025",
         "bullets": [
-          "<strong>B.S. Ecological Landscape Design / Minor in Architectural Engineering, JBNU (President's Award)</strong> — Overall GPA 3.92/4.5, Major GPA 4.28/4.5 (Rank 9/29), Graduation Design ‘INSIDE OUT’ A+ (Feb 2025)",
-          "<strong>English OPIc IM3</strong> (Feb 2025 – Feb 2027) & <strong>Completed JBNU Student Ambassadors ‘Jeonyul’ (24th)</strong> (Feb 2025)"
+          "<strong>Graduated from Jeonbuk National University (President’s Award for Outstanding Graduate)</strong> — B.S. Ecological Landscape Design, Minor Architectural Engineering (GPA 3.92/4.5, Major 4.28/4.5, Rank 9/29, 176 volunteer hrs) (Feb 2025)",
+          "<strong>Earned English OPIc IM3</strong> (Feb 2025–Feb 2027) & completed <strong>24th Student Ambassador ‘Jeonyul’</strong> term (Feb 2025)"
         ]
       },
       {
         "year": "2024",
         "bullets": [
-          "<strong>JBNU Global Outreach Corps ‘Jeonbit’ (Thailand & Vietnam)</strong> — English admissions PTs, official MC & interpretation, 176 volunteer hours, planned & published 44-member book ‘Jeonbit Story’ on time; 3 press features (Jul 2024)",
-          "<strong>JBNU Student Ambassadors ‘Jeonyul’ (24th)</strong> — Official protocol for Quy Nhon delegation (Oct), high school tour leading, contributed to 1M+ view team promotional reels (Mar 2024 – Feb 2025)",
-          "<strong>Service Manager Level 2 Certified</strong> (Sep 2024)"
+          "<strong>JBNU Global Outreach Corps ‘Jeonbit’ (Thailand & Vietnam)</strong> — English admissions PT/MC, 176 volunteer hrs, editorial & publication lead of 44-member book ‘Jeonbit Story’, 3 ASEAN Express articles (Jul 2024)",
+          "<strong>Graduation Thesis & Exhibition ‘INSIDE OUT’ (A+)</strong> & <strong>Student Ambassador Video Team</strong> (1M+ view campaign, Mar 2024–Feb 2025)",
+          "<strong>Service Manager Level 2</strong> (Sep), <strong>Quy Nhon VIP Delegation Protocol</strong> (Oct) & <strong>University Essay Excellence Prize</strong> (Jun)"
+        ],
+        "items": []
+      },
+      {
+        "year": "2023",
+        "bullets": [
+          "<strong>Career Center Peer Mentor</strong> — 13 sessions (36 hrs) for 3 freshmen & Mentoring Expo presenter (Spring)",
+          "<strong>Began Minor in Architectural Engineering</strong> & <strong>Major Outreach Ambassador</strong> across 10 high schools (Mar 2023–Jun 2024)",
+          "<strong>University of San Jose-Recoletos (Philippines) Intensive English Exchange</strong> (Jan–Feb) & <strong>2023 K-League K-WIN CUP</strong> Defender (Oct)"
+        ]
+      },
+      {
+        "year": "2022",
+        "bullets": [
+          "<strong>Seoul National University Domestic Exchange</strong> (Fall, GPA 3.90/4.5) — Landscape Design 1 A+ (‘CAMP+US’, <strong>LAAS Alumni Award Excellence Prize</strong>) & Ceramics A+ (‘MOUNT-H’)",
+          "<strong>JBNU Exchange Buddy Certificate</strong> (30+ hrs, Aug 2022)"
+        ]
+      },
+      {
+        "year": "2021",
+        "bullets": [
+          "<strong>Entered Dept. of Ecological Landscape Design, Jeonbuk National University</strong>",
+          "<strong>UNEP Angel Jeonbuk Chapter President</strong> & <strong>College Student Council Policy Planning Member</strong>",
+          "<strong>Good Class Essay Excellence Award</strong> (Fall) & began <strong>International Buddy</strong> program"
+        ],
+        "items": [
+          "<strong>Academic Affairs Student Monitoring Group (2nd Term)</strong> — Monitored course operations and proposed academic system improvements (Sep–Dec 2021)"
         ]
       }
     ]
@@ -5868,13 +6143,11 @@
         </article>`).join("");
 
       // Jobfit Matrix
-      if (document.getElementById("jobfitKicker")) {
-        document.getElementById("jobfitKicker").textContent = m.jobfitKicker;
-        document.getElementById("jobfitTitle").textContent = m.jobfitTitle;
-        document.getElementById("jobfitSub").textContent = m.jobfitSub;
-        document.getElementById("jobfitHeadRow").innerHTML = m.jobfitHeaders.map((h) => `<th>${h}</th>`).join("");
-        document.getElementById("jobfitBody").innerHTML = m.jobfitRows.map((r) => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
-      }
+      document.getElementById("jobfitKicker").textContent = m.jobfitKicker;
+      document.getElementById("jobfitTitle").textContent = m.jobfitTitle;
+      document.getElementById("jobfitSub").textContent = m.jobfitSub;
+      document.getElementById("jobfitHeadRow").innerHTML = m.jobfitHeaders.map((h) => `<th>${h}</th>`).join("");
+      document.getElementById("jobfitBody").innerHTML = m.jobfitRows.map((r) => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
 
       // Projects section header + Filters + KPIs
       document.getElementById("projectsLabel").textContent = m.projectsLabel;
@@ -5900,15 +6173,13 @@
       // Activities & Video
       document.getElementById("activitiesLabel").textContent = m.activitiesLabel;
       document.getElementById("activitiesTitle").innerHTML = m.activitiesTitle;
-      if (document.getElementById("videoLabel")) {
-        document.getElementById("videoLabel").textContent = m.videoLabel;
-        document.getElementById("videoHeading").textContent = m.videoHeading;
-        document.getElementById("videoBadge").textContent = m.videoBadge;
-        document.getElementById("videoSub").textContent = m.videoSub;
-        document.getElementById("videoCap1").innerHTML = m.videoCap1;
-        document.getElementById("videoCap2").innerHTML = m.videoCap2;
-        document.querySelectorAll(".video-yt-link").forEach((a) => { a.textContent = m.videoYtLink; });
-      }
+      document.getElementById("videoLabel").textContent = m.videoLabel;
+      document.getElementById("videoHeading").textContent = m.videoHeading;
+      document.getElementById("videoBadge").textContent = m.videoBadge;
+      document.getElementById("videoSub").textContent = m.videoSub;
+      document.getElementById("videoCap1").innerHTML = m.videoCap1;
+      document.getElementById("videoCap2").innerHTML = m.videoCap2;
+      document.querySelectorAll(".video-yt-link").forEach((a) => { a.textContent = m.videoYtLink; });
 
       // Timeline & Credentials
       document.getElementById("timelineLabel").textContent = m.timelineLabel;
@@ -6178,7 +6449,6 @@
       if (data.archiveTabs && data.archiveItems && data.archiveItems.length) {
         detailDrawerEl.classList.add("wide-archive");
         drawerArchiveWrap.classList.add("active");
-      const archDetails = document.getElementById("archiveDetails"); if (archDetails) archDetails.removeAttribute("open");
         archiveTabsEl.innerHTML = data.archiveTabs.map((t, idx) => `<button type="button" class="archive-tab-btn${idx === 0 ? " active" : ""}" data-tab-id="${t.id}">${t.label}</button>`).join("");
         archiveTabsEl.querySelectorAll(".archive-tab-btn").forEach((btn) => btn.addEventListener("click", () => renderArchiveTab(data, btn.dataset.tabId)));
         renderArchiveTab(data, data.archiveTabs[0].id);
