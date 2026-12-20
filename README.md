@@ -1,66 +1,72 @@
-# 정현아 | 프로젝트 매니저(PM) · 공간·경험 기획 · 사업운영
+# Jeong Hyoun-A | Project Manager (PM) · Spatial & Experience Planning · Operations
 
-도면을 읽던 눈으로 현장의 변수를 먼저 찾고, 1억 원대 예산과 현장을 끝까지 닫는 실무자 정현아의 포트폴리오 및 이력서 저장소입니다.  
-단일 `index.html` 기반 4-in-1 구조로 구성되어 있으며, 상단 전환 바 또는 아래 링크를 통해 국·영문 포트폴리오와 A4 인쇄 최적화 웹 이력서를 바로 확인할 수 있습니다.
+Portfolio and resume repository for Jeong Hyoun-A, a project manager combining spatial planning literacy with disciplined budget, vendor, and site operations.  
+Built as a single 4-in-1 `index.html`, the site supports instant switching between Korean/English portfolios and print-ready A4 web resumes.
 
-## 바로가기
+## Quick Links
 
-| 구분 | 설명 | 링크 |
+| View | Description | Link |
 | :--- | :--- | :--- |
-| 국문 포트폴리오 | 주요 프로젝트 의사결정 기록, 설계 아카이브 21종, 활동 내역 | [포트폴리오 열기](https://iamjerry37.github.io/) |
-| 영문 포트폴리오 | 전체 영문 번역 포트폴리오 | [Open Portfolio (EN)](https://iamjerry37.github.io/?lang=en) |
-| 국문 이력서 | 웹 열람 및 A4 PDF 저장·인쇄 지원 | [이력서 열기](https://iamjerry37.github.io/?view=resume) |
-| 영문 이력서 | 웹 열람 및 A4 PDF 저장·인쇄 지원 | [Open Resume (EN)](https://iamjerry37.github.io/?lang=en&view=resume) |
+| English Portfolio | Full English portfolio, project decision logs, and 21-plate design archive | [Open Portfolio (EN)](https://iamjerry37.github.io/?lang=en) |
+| Korean Portfolio | Full Korean portfolio | [Open Portfolio (KR)](https://iamjerry37.github.io/) |
+| English Resume | Web resume with A4 PDF print/save support | [Open Resume (EN)](https://iamjerry37.github.io/?lang=en&view=resume) |
+| Korean Resume | Web resume with A4 PDF print/save support | [Open Resume (KR)](https://iamjerry37.github.io/?view=resume) |
 
-## 핵심 성과
+## Key Results
 
-| 영역 | 주요 실적 | 검증 결과 |
+| Domain | Scope & Execution | Outcome |
 | :--- | :--- | :--- |
-| 사업 예산 및 시설공사 | 5개 재원(강의실 환경개선 5,000만 공모 당선·국립대학육성 2,900만·글로컬 1,200만·대학회계 682.1만·PBL 3건 600만) 집행 기준 사전 분류 및 시설공사 견적·정산 총괄 | **1억 382만 원 운영 · 감사 지적 0건** |
-| 벤더 조달 및 자산관리 | 대학 인프라 교체 사업(4,774.5만 원) 중 학과 배정분 전담. 실습 사양 기준 규격·비교견적 검토, 실물 검수, 세금계산서 정산 및 KORUS 고정자산 등록 | **682.1만 원 조달 · 자산 등록 무결점 100%** |
-| 오프라인 현장 운영 | 전문가 특강 9회, 현장답사 4회(새만금 수목원·정부세종청사·서울 궁궐 21명 등), 부안 조경세미나(100여 명, 1,000만 원) 기획·동선 통제·정산 총괄 | **순참여 48명 · 만족도 91.1% · 안전사고 0건** |
-| 유관부서 행정 조율 | KORUS·Oasis·JST 기반 학사·인사·사업 공문 및 유관부서 협업 문서 기한 내 처리 | **행정·협업 문서 200건+ 완결** |
+| Budget & Facilities | Managed 5 public funding streams (KRW 50M Classroom Renovation Grant, KRW 29M National Univ. Development, KRW 12M Glocal, KRW 6.82M Univ. Account, KRW 6M across 3 PBL projects) with pre-mapped compliance checklists and renovation quotation review | **KRW 103.82M managed · 0 audit findings** |
+| Procurement & Assets | Led departmental share within a KRW 47.75M campus infrastructure upgrade: spec-first quote verification, purchase orders, physical inspection, tax invoices, and KORUS ERP fixed-asset registration | **KRW 6.82M procured · 100% asset registration accuracy** |
+| Site & Event Operations | Directed 9 expert lectures, 4 field trips (Saemangeum Arboretum, Government Complex Sejong, 21-person Seoul palace study tour), the Buan Landscape Seminar (~100 attendees, KRW 10M), and a career-readiness program (approx. KRW 2M) | **48 unique participants · 91.1% satisfaction · 0 safety incidents** |
+| Admin & Coordination | Processed official documents and coordinated cross-departmental workflows across KORUS, Oasis, and JST systems | **200+ documents delivered on schedule** |
 
-## 주요 프로젝트
+## Selected Projects
 
-### 1. 5개 재원 사업 포트폴리오 · 시설공사·조달 및 현장 운영 PM
-* **기간 및 소속:** 2026.03 – 현재 | 전북대학교 생태조경디자인학과 조교(계약직)
-* **역할 및 해결 기준:** 규정이 상이한 5개 재원의 지출 증빙 기준을 집행 전 매트릭스로 사전 분류해 정산 반려 리스크를 차단하고, 5,000만 원 규모 강의실 환경개선 사업 당선 후 시설공사 견적과 기자재 구매 실무를 주도했습니다. 대규모 답사와 세미나에서는 이동 동선과 안전 버퍼를 사전 설계해 운영했습니다.
-* **성과:** 총 1억 382만 원 예산 및 682.1만 원 기자재 조달 감사 지적 0건, 만족도 91.1%, 안전사고 0건 완결.
+### 1. Five-Fund Budget Portfolio, Facility Renovation & Site Operations
+* **Period & Role:** Mar 2026 – Present | Department Assistant (Project & Operations PM), Dept. of Ecological Landscape Design, Jeonbuk National University
+* **Approach:** Pre-distributed a fund-by-fund checklist to prevent disallowed expenses across five conflicting public funding rules. Led facility renovation quotation and equipment purchasing after winning the KRW 50M Classroom Renovation Grant, and locked transit and safety buffers ahead of large-scale field visits and seminars.
+* **Outcome:** Zero audit findings across KRW 103.82M in funding and KRW 6.82M in procurement, 91.1% participant satisfaction (career program), and zero safety incidents across all events.
 
-### 2. 공간·조경 설계 프로젝트 (`CAMP+US` · `INSIDE OUT`)
-* **구성:** 2인 팀 설계 `CAMP+US`(서울대학교 조경학과 국내 학사교류, 2022) 및 단독 졸업설계 `INSIDE OUT` 포함 총 **21종 설계 도판 아카이브**
-* **역할 및 해결 기준:** 제한된 부지와 지하 채광 제약이 있는 창천문화공원에서 평면 분할 대신 600mm 3단 레벨과 유리 채광 구조를 적용해 영역 구분, 좌석, 지하 층고 문제를 동시에 해결했습니다.
-* **성과:** 서울대학교 조경학과 **LAAS 동문상 우수상** 수상, 조경설계 A+.
+### 2. Spatial & Landscape Design: *CAMP+US* & *INSIDE OUT*
+* **Scope:** 2-person studio project *CAMP+US* (Jeong Hyoun-A & Song Min-A, Seoul National University domestic exchange, Fall 2022) and solo undergraduate graduation project *INSIDE OUT* (honoring Martyr Lee Se-jong)
+* **Archive:** **21 design plates** (3 final panels, 7 presentation deck spreads, 9 OCP pin-up studies, and 2 *INSIDE OUT* plates)
+* **Approach:** On the tight Changcheon Culture Park site, replaced flat zoning with a **600mm 3-tier stepped structure** and glass daylighting (side-tier glazing, central atrium, glass floor) to simultaneously solve spatial zoning, integrated seating, and underground futsal ceiling height. Graded ground-level privacy through concrete aggregate density (XL to M) and path curvature.
+* **Outcome:** **Excellence Prize, SNU LAAS Alumni Award (2022)**; A+ in Landscape Design 1 and graduation project.
 
-### 3. 국제화역량활동단 ‘전빛’ 글로벌 프로젝트 및 『전빛이야기』 완간
-* **기간 및 규모:** 2024.07 (3주) | 태국 방콕 · 베트남 퀴논 | 활동단 44명 · 해외봉사 176시간
-* **역할 및 해결 기준:** 현지 유학 설명회 영어 발표 및 공식 MC·통역을 수행하고, 파견 직후 44명 단원의 일정 분산에 따른 원고 지연 위험을 막기 위해 인쇄일 기준 역산 스케줄링과 개별 인터뷰 슬롯 배정, 편집 템플릿 표준화를 적용해 **기획·편집·제작을 총괄**했습니다. (현지 홍보 영상은 홍보대사 팀 제작 실적으로 구분)
-* **성과:** 44명 전원 기록이 담긴 『전빛이야기』 기한 내 완간·배포, 아세안익스프레스 현지 언론 3건 보도.
+### 3. Global Outreach Corps "Jeonbit" & *Jeonbit Story*
+* **Period & Scale:** Jul 2024 (3 weeks) | Bangkok, Thailand & Quy Nhon, Vietnam | 44 members · 176 volunteer hours
+* **Role:** **Editorial & Production Lead** for the 44-member publication *Jeonbit Story*; English admissions presenter, official MC, and interpreter during university/high school visits, K-culture workshops, and partner visits (Quy Nhon City Hall, CJ Vina Agri, Cellplus). *(Promotional videos were produced separately by the Student Ambassador Video Team.)*
+* **Approach:** To avoid manuscript bottlenecks as 44 members dispersed after deployment, replaced voluntary submissions with reverse-scheduled 1:1 interview slots anchored to the print deadline and standardized editorial templates.
+* **Outcome:** Delivered and distributed *Jeonbit Story* on schedule with all 44 members represented; covered in 3 ASEAN Express articles ([Article 1](https://www.aseanexpress.co.kr/news/article.html?no=10147) · [Article 2](https://www.aseanexpress.co.kr/news/article.html?no=10149) · [Article 3](https://www.aseanexpress.co.kr/news/article.html?no=10148)).
 
-## 협업 및 활동
+## Leadership & Activities
 
-* **전북대학교 홍보대사 ‘전율’ 24기 영상팀 (2024.03 – 2025.02):** 팀 제작 SNS 숏폼 캠페인(조회수 100만+ 콘텐츠 배출, 공식 계정 팔로워 약 1만 명 증가 기여), 해외 VIP(베트남 퀴논시 대표단 등) 의전 및 캠퍼스 투어 운영
-* **도예 시리즈 `MOUNT-H` (개인 작업):** 산악 동아리 등반·트레킹 경험을 판성형 적층 기법의 도예 작품 3점으로 구현
-* **교내외 리더십 및 협업:** 교환학생 버디(다국적 학생 3명 전담), 여자축구부 ‘제우스’(2023 K-리그 K-WIN CUP 출전), UNEP Angel 전북지부 33기 부원(2021.03–08) · 34기 회장(2021.09–12), 학사관리과 학생 모니터링단 2기(2021.09–12), 혁신교육원 HRC 기숙형 장학생
+* **JBNU Student Ambassador "Jeonyul" 24th, Video Team (Mar 2024 – Feb 2025):** Co-produced team SNS short-form campaigns exceeding 1M+ views (contributing to ~10K follower growth); handled international VIP protocol (e.g., Quy Nhon City delegation) and campus/high school tours.
+* **Ceramic Series *MOUNT-H* (SNU Ceramics, A+):** Three slab-built layered colored-clay works translating indoor climbing and ridge trekking experiences from the university alpine club into ceramic form.
+* **Exchange Student Buddy (Sep 2021 – Aug 2022):** Dedicated buddy for 3 international exchange students from Malaysia and Vietnam (30+ certified hours).
+* **Women's Football Club "Zeus" (2022 – 2024):** Competed as a defender for the Jeonbuk team in the 2023 K-League K-WIN CUP.
+* **Campus & Environmental Leadership:** UNEP Angel Jeonbuk Chapter — 33rd Member (Mar–Aug 2021) & 34th President (Sep–Dec 2021); Academic Affairs Student Monitoring Group, 2nd Term (Sep–Dec 2021); HRC Honors Residential College Scholarship Recipient (Sep 2021–); Major Outreach Mentor.
 
-## 학력 및 자격
+## Education, Awards & Credentials
 
-* **학력**
-  * 전북대학교 생태조경디자인학과 학사(B.S.) · 건축공학과 부전공 (2021.03 – 2025.02) | 전체 평점 3.92/4.5 · 전공 평점 4.28/4.5
-  * 서울대학교 조경학과 국내 학사교류 수료 (2022년 2학기)
-* **수상**
-  * 전북대학교 우수졸업생 총장상 (2025.02)
-  * 서울대학교 조경학과 LAAS 동문상 우수상 (2022)
-  * 에세이 공모전 우수상 (2024.06)
-* **어학 · 자격 · 수료**
-  * OPIc IM3 (2025.02)
-  * 서비스매니저 2급 (2024.09)
-  * Claude Academy ‘AI Fluency: Framework and Foundations’ 수료 (2026.12)
-* **활용 도구**
-  * 행정·업무: KORUS, Oasis, JST, Excel, PowerPoint
-  * 공간·디자인: Rhino 3D, Adobe Photoshop
+* **Education**
+  * **Jeonbuk National University** — B.S. in Ecological Landscape Design, Minor in Architectural Engineering (Mar 2021 – Feb 2025) | Overall GPA **3.92 / 4.5** · Major GPA **4.28 / 4.5**
+  * **Seoul National University** — Domestic Exchange, Dept. of Landscape Architecture (Sep – Dec 2022) | Exchange GPA **3.90 / 4.5** (15 credits)
+  * **University of San Jose-Recoletos (Philippines)** — Intensive English Exchange Program (Jan – Feb 2023)
+* **Awards**
+  * President's Award for Outstanding Graduate, Jeonbuk National University (Feb 2025)
+  * Excellence Prize, SNU LAAS Alumni Award (2022)
+  * Excellence Prize, Essay Contest (Jun 2024)
+  * Good Class Essay Award (2021)
+* **Languages, Certifications & Coursework**
+  * Korean (Native) · English (**OPIc IM3**, Feb 2025) · Spanish (Elementary)
+  * Service Manager Level 2, KCDI (Sep 2024)
+  * Claude Academy — *AI Fluency: Framework and Foundations* (Dec 4, 2026 · [Verify Certificate](https://academy.claude.com/verify/e17c1dbb35196ea54a44ccb4674beff9))
+* **Systems & Tools**
+  * ERP & Productivity: KORUS, Oasis, JST, Excel, PowerPoint, MS Word
+  * Spatial Design & Media: Rhino 3D, Adobe Photoshop, Adobe Illustrator, DaVinci Resolve
 
-## 연락처
+## Contact
 
 * Email: `hana9256@naver.com`
